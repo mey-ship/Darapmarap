@@ -723,7 +723,8 @@ FU_swiss_missions_3 = {
 			}
 		}
 		effect = {
-            garrison_size = 0.3
+			add_mil_power = 50
+			add_army_tradition = 15
 		}
 	}
 }
@@ -789,7 +790,15 @@ FU_swiss_missions_4 = {
 		}
 		effect = {
 			75 = { 
-				create_or_add_center_of_trade_level = { level = 1 }
+				if = {
+					limit = {
+						NOT = { province_has_center_of_trade_of_level = 1 }
+					}
+					center_of_trade = 1
+				}
+				else = {
+					add_center_of_trade_level = 1
+				}
 				
 				custom_tooltip = " "
 				

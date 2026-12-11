@@ -326,7 +326,7 @@ christian = {
 			catholic
 		}
 		country = {
-			development_cost = -0.05
+			build_cost = -0.05
 			technology_cost = -0.05
 		}
 		
@@ -747,8 +747,8 @@ christian = {
 			}
 
 			icon_pancreator = {
-				technology_cost = -0.10
-				build_cost = -0.1
+				technology_cost = -0.05
+				build_cost = -0.05
 				
 				allow = {
 					always = yes
@@ -764,9 +764,8 @@ christian = {
 			}
 	
 			icon_nicholas = {
-				improve_relation_modifier = 0.25
-				ae_impact = -0.1
-				
+				global_tax_modifier = 0.2
+
 				visible = {
 					always = yes
 				}
@@ -830,10 +829,6 @@ christian = {
 		country = {
 			defensiveness = 0.15
 			tolerance_own = 1
-		}
-		country_as_secondary = {
-			siege_ability = 0.1
-			defensiveness = 0.1
 		}
 		province = {
 			local_missionary_strength = -0.02

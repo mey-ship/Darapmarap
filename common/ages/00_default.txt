@@ -20,6 +20,7 @@ age_of_discovery = {
 					}
 				}
 			}
+			hidden_trigger = { ai = no }
 			custom_trigger_tooltip = {
 				tooltip = obj_discover_america_tooltip
 				OR = {
@@ -39,6 +40,7 @@ age_of_discovery = {
 					}
 				}
 			}
+			hidden_trigger = { ai = no }
 			total_development = 100
 
 		}
@@ -47,6 +49,7 @@ age_of_discovery = {
 		
 	
 		obj_5_centers_of_trade = {
+			hidden_trigger = { ai = no }
 			calc_true_if = {
 				all_owned_province = {
 					OR = {
@@ -60,6 +63,7 @@ age_of_discovery = {
 			}
 		}
 		obj_30_development_city = {
+			hidden_trigger = { ai = no }
 			custom_trigger_tooltip = {
 				tooltip = obj_30_development_city_tooltip
 				any_owned_province = {
@@ -72,6 +76,7 @@ age_of_discovery = {
 			}
 		}
 		obj_renaissance = {
+			hidden_trigger = { ai = no }
 	 		has_institution = renaissance
 	 		all_state_province = {
 	 			renaissance = 100
@@ -82,6 +87,7 @@ age_of_discovery = {
 			allow = {
 				religion_group = christian
 			}
+			hidden_trigger = { ai = no }
 			calc_true_if = {
 				all_subject_country = {
 					OR = {
@@ -97,14 +103,17 @@ age_of_discovery = {
 			allow = {
 				NOT = { religion_group = christian }
 			}
+			hidden_trigger = { ai = no }
 			vassal = 5
 		}		
 	
 		obj_two_continents = {
+			hidden_trigger = { ai = no }
 			num_of_continents = 2
 		}
 	
 		obj_humiliate_rival = {
+			hidden_trigger = { ai = no }
 			custom_trigger_tooltip = {
 				tooltip = obj_humiliate_rival_tooltip
 				has_country_flag = humiliated_rival
@@ -294,6 +303,7 @@ age_of_reformation = {
 	
 	objectives = {
 		obj_christian_convert = {
+			hidden_trigger = { ai = no }
 			OR = {
 				religion = protestant
 				religion = reformed
@@ -303,6 +313,7 @@ age_of_reformation = {
 		}
 		
 		obj_humanism_religious = {
+			hidden_trigger = { ai = no }
 			OR = {
 				full_idea_group = humanist_ideas
 				full_idea_group = religious_ideas
@@ -310,6 +321,7 @@ age_of_reformation = {
 		}
 		
 		obj_convert_10_provinces = {
+			hidden_trigger = { ai = no }
 			custom_trigger_tooltip = {
 				tooltip = obj_convert_10_provinces_tooltip
 				check_variable = { which = num_converted_religion value = 10 }
@@ -317,6 +329,7 @@ age_of_reformation = {
 		}
 		
 		obj_colonial_empire = {
+			hidden_trigger = { ai = no }
 			calc_true_if = {
 				all_subject_country = {
 					OR = {
@@ -332,6 +345,7 @@ age_of_reformation = {
 		}
 		
 		obj_force_converted = {
+			hidden_trigger = { ai = no }
 			custom_trigger_tooltip = {
 				tooltip = obj_force_converted_tooltip
 				has_country_flag = force_converted
@@ -339,6 +353,7 @@ age_of_reformation = {
 		}
 		
 		obj_asian_trade = {
+			hidden_trigger = { ai = no }
 			OR = {
 				trading_bonus = {
 					trade_goods = spices
@@ -362,6 +377,7 @@ age_of_reformation = {
 		}
 		
 		obj_unify_culture = {	
+			hidden_trigger = { ai = no }
 			is_subject = no
 			has_unified_culture_group = yes
 		}
@@ -553,10 +569,12 @@ age_of_absolutism = {
 		
 	objectives = {
 		obj_3_trade_companies = {
+			hidden_trigger = { ai = no }
 			num_of_trade_companies = 3
 		}
 		
 		obj_universities = {
+			hidden_trigger = { ai = no }
 			num_of_owned_provinces_with = {
 				has_building = university 
 				value = 5 
@@ -564,23 +582,28 @@ age_of_absolutism = {
 		}
 	
 		obj_large_forcelimit = {
+			hidden_trigger = { ai = no }
 			land_forcelimit = 200
 		}
 		
 		obj_90_absolutism = {
+			hidden_trigger = { ai = no }
 			absolutism = 90
 		}
 		
 		obj_emperor_of_china = {
+			hidden_trigger = { ai = no }
 			is_emperor_of_china = yes
 			imperial_mandate = 50
 		}
 		
 		obj_cultures_accepted = {
+			hidden_trigger = { ai = no }
 			num_accepted_cultures = 5
 		}
 		
 		obj_win_religious_war = {
+			hidden_trigger = { ai = no }
 			custom_trigger_tooltip = {
 				tooltip = obj_religious_league_war_on_winning_side_tooltip
 				has_country_flag = religious_league_war_on_winning_side
@@ -789,10 +812,12 @@ age_of_revolutions = {
 	
 	objectives = {
 		obj_parliament = {
+			hidden_trigger = { ai = no }
 			has_parliament = yes
 		}
 		
 		obj_emperor = {
+			hidden_trigger = { ai = no }
 			OR = {	
 				is_emperor = yes
 				government_rank = 3
@@ -800,11 +825,13 @@ age_of_revolutions = {
 			}
 		}
 		obj_large_subject = {
+			hidden_trigger = { ai = no }
 			any_subject_country = {
 				total_development = 250
 			}
 		}
 		obj_disc_army = {
+			hidden_trigger = { ai = no }
 			has_global_modifier_value = {
 				which = discipline
 				value = 0.25
@@ -812,15 +839,18 @@ age_of_revolutions = {
 			}
 		}
 		obj_huge_capital = {
+			hidden_trigger = { ai = no }
 			capital_scope = {
 				development = 50
 			}
 		}
 		obj_great_general = {
+			hidden_trigger = { ai = no }
 			has_commanding_three_star = yes
 		}
 	
 		obj_two_institutions = {
+			hidden_trigger = { ai = no }
 			num_of_owned_and_controlled_institutions = 2
 		}
 	}

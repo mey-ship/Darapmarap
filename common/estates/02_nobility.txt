@@ -445,10 +445,8 @@ estate_nobles = {
 	
 	privileges = {
 		estate_nobles_land_rights
-		estate_nobles_nobility_primacy
 		estate_nobles_officer_corp
 		estate_nobles_levies
-		estate_nobles_advisors
 		estate_nobles_right_of_counsel
 		estate_nobles_french_strong_duchies
 		estate_nobles_supremacy_over_crown
@@ -535,7 +533,6 @@ estate_nobles = {
 		estate_nobles_four_class_system
 		estate_nobles_hungarian_nobility_privileges
 		estate_nobles_austrian_nobility_privileges
-		ME_lot_frankish_culture
 	}
 
 	agendas = {

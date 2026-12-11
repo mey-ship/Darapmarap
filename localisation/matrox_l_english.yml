@@ -194,3 +194,9 @@ world_trade_center_2_desc:0"An unrivaled inland trade metropolis connecting cont
  gecko_mercs.1.j:0 "Display 9 Tiers"
  gecko_mercs.1.k:0 "Display 10 Tiers"
  gecko_mercs.1.l:0 "Back"
+
+bukhara_khanate_reform:0 "Bukharan Khanate"
+bukhara_khanate_reform_desc:0 "A centralized monarchy retaining the tribal allegiance of the Uzbek clans."
+
+spend_splendor_reform_progress_title:0 "Spend Splendor for Reform Progress"
+spend_splendor_reform_progress_desc:0 "Convert 800 Splendor into 50 Government Reform Progress."

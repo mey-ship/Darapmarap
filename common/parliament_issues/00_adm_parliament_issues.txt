@@ -272,11 +272,6 @@ charter_university = {
 	}	
 }
 
-	ai_will_do = {
-		factor = 1	
-	}	
-}
-
 election_reform = {
 
 	category = 3

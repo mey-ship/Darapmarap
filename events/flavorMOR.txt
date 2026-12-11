@@ -141,7 +141,7 @@ country_event = {
 	fire_only_once = yes
 	
 	trigger = {
-		tag = 
+		always = no
 		NOT = { is_year = 1455 } #Died in 1448
 	}
 	
@@ -167,7 +167,7 @@ country_event = {
 	fire_only_once = yes
 	
 	trigger = {
-		tag = 
+		always = no
 		has_country_flag = mor_death_of_yahya
 		NOT = { is_year = 1490 }
 	}
@@ -234,7 +234,7 @@ country_event = {
 	fire_only_once = yes
 	
 	trigger = {
-		tag = 
+		always = no
 		has_country_flag = mor_wattasid_power
 	}
 	

@@ -217,8 +217,8 @@ GBR_ideas = {
 	}
 	britanna_rules_the_waves = {
 		blockade_efficiency = 0.33
-		allowed_marine_fraction = 0.50
-		army_tradition = 0.5
+		allowed_marine_fraction = 0.25
+		army_tradition = 0.25
 	}
 }
 
@@ -625,14 +625,14 @@ SCA_ideas = {
 		trade_efficiency = 0.1
 	}
 	sca_norwegian_marines = {
-		land_morale = 0.05
+		land_morale = 0.1
 	}
 	sca_finnish_hakkapeliita = {
 		cavalry_fire = 0.5
 		cavalry_cost = -0.15
 	}
 	sca_swedish_carolean = {
-		infantry_power = 0.2
+		infantry_power = 0.15
 	}
 	sca_empire_of_the_north = {
 		max_absolutism = 10
@@ -708,14 +708,12 @@ RUS_ideas = {
 		auto_explore_adjacent_to_colony = yes
 	}
 	russian_artillery_yard = {
-		artillery_cost = -0.1
 		artillery_power = 0.1
 	}
 	life_long_conscription  = {
-		land_forcelimit_modifier = 0.33
+		land_forcelimit_modifier = 0.25
 	}
 	abolish_the_mestnichestvo = {
-		yearly_corruption = -0.1
 		land_morale = 0.05
 	}
 	table_of_ranks = {
@@ -724,7 +722,7 @@ RUS_ideas = {
 	}	
 	curriculum_of_the_cadet_corps = {
 		discipline = 0.05
-		fire_damage_received = -0.1
+		fire_damage_received = -0.05
 	}
 }
 
@@ -845,20 +843,20 @@ HOL_ideas = {
 		leader_naval_fire = 2
 	}
 	embrace_humanism = {
-		artillery_power = 0.1
+		artillery_power = 0.05
 	}
-	army_sappers = {
+	army_sappers1 = {
 		allowed_marine_fraction = 0.25
 	}
 	platoon_fire = {
-		production_efficiency = 0.15
+		production_efficiency = 0.1
 	}
 }
 
 NED_ideas = {
 	start = {
-		production_efficiency = 0.15
-		global_manpower_modifier = 0.15
+		production_efficiency = 0.1
+		global_sailors_modifier = 0.25
 	}
 	bonus = {
 		trade_efficiency = 0.15
@@ -870,24 +868,24 @@ NED_ideas = {
 	free = yes		#will be added at load.
 
 	amsterdam_wisselbank1 = {
-		land_morale = 0.05
-		fire_damage_received = -0.05
+		fire_damage_received = -0.1
 	}
 	dutch_trading_spirit1 = {
 		development_cost = -0.1
 	}
 	polders1 = {
-		state_governing_cost = -0.2
+		reform_progress_growth = 0.1
+		allowed_marine_fraction = 0.25
 	}
 	instructie_voor_de_admiraliteiten1 = {
-		global_trade_goods_size_modifier = 0.15
+		global_trade_goods_size_modifier = 0.1
 	}
 	embrace_humanism1 = {
 		artillery_power = 0.15
 	}
 	army_sappers1 = {
-		defensiveness = 0.15
-		garrison_damage = 0.5
+		defensiveness = 0.2
+		garrison_size = 0.25
 	}
 	platoon_fire1 = {
 		fire_damage = 0.1
@@ -1769,7 +1767,7 @@ POL_ideas = {
 		infantry_power = 0.1
 	}
 	winged_hussars = {
-		cavalry_power = 0.3
+		cavalry_power = 0.1
 		can_recruit_hussars = yes
 	}
 	wojsko_komputoe = {
@@ -1882,20 +1880,22 @@ PLC_ideas = {
 	
 	plc_prosperous_folwarks = { #Same for all of them
 		global_trade_goods_size_modifier = 0.10
+		land_morale = 0.1
 	}
 	pol_jagiellonian_university = {
 		idea_cost = -0.10
 	}
 	plc_the_obrona_potoczna = { #Same for all of them
 		drill_gain_modifier = 0.25
-		army_tradition = 1
+		army_tradition = 0.5
 	}
 	winged_hussars = { 
-		cavalry_power = 0.3
+		cavalry_power = 0.15
 		can_recruit_hussars = yes
 	}
 	plc_refine_our_golden_liberty = { #Same for all of them
-		country_admin_power = 1 
+		country_military_power = 1 
+		global_manpower_modifier = 0.25
 	}
 	pol_royal_guards = {
 		infantry_power = 0.15
@@ -2145,7 +2145,7 @@ MUG_ideas = {
 		global_manpower_modifier = 0.2
 	}
 	zabt_system = {
-		global_tax_modifier = 0.15
+		shock_damage = 0.05
 	}
 	mughal_architecture = {
 		fire_damage = 0.1
@@ -2356,7 +2356,7 @@ SCO_Ideas = {
 
 HUN_ideas = {
 	start = {
-		cavalry_power = 0.20
+		cavalry_power = 0.1
 		army_tradition_decay = -0.01
 	}
 	
@@ -5042,12 +5042,12 @@ GEO_ideas = {
 
 AFG_ideas = {
 	start = {
-		cavalry_power = 0.15
+		cavalry_power = 0.1
 		core_creation = -0.15
 	}
 	
 	bonus = {
-		discipline = 0.05
+		leader_land_shock = 1
 	}
 	
 	trigger = {
@@ -5060,6 +5060,7 @@ AFG_ideas = {
 	}
 	shadows_of_the_hindu_kush = {
 		defensiveness = 0.25
+		discipline = 0.05
 	}
 	tureh = {
 		global_manpower_modifier = 0.2
@@ -5069,7 +5070,6 @@ AFG_ideas = {
 	}
 	durrani_imperialism = {
 		general_cost = -0.33
-		leader_land_shock = 1
 	}
 	institutionalized_loya_jirga = {
 		legitimacy = 1
@@ -10430,11 +10430,11 @@ YUA_ideas = {
 
 BUK_ideas = {
 	start = {
-		cavalry_power = 0.20
-		development_cost = -0.05
+		cavalry_power = 0.15
+		num_accepted_cultures = 1
 	}
 	bonus = {
-		build_cost = -0.15
+		build_cost = -0.1
 	}
 	trigger = {
 		tag = BUK
@@ -10457,14 +10457,13 @@ BUK_ideas = {
 		shock_damage = 0.1
 	}
 	buk_the_ark = {
-		fort_maintenance_modifier = -0.25
+	tolerance_of_heathens_capacity = 1
 	}
 	buk_the_tower_of_death = {
-		global_manpower_modifier = 0.15
+		global_manpower_modifier = 0.1
 	}
 	buk_sahih_al-bukhari = {
-		tolerance_own = 1
-		global_heretic_missionary_strength = 0.02
+		land_morale = 0.05
 	}
 }
 
@@ -12863,7 +12862,7 @@ QOM_ideas = {
 	
 	qom_jibal = {
 		defensiveness = 0.2
-		cavalry_power = 0.15
+		cavalry_power = 0.1
 	}
 	in_honor_of_ali = {
 		discipline = 0.03
@@ -14961,6 +14960,7 @@ RJP_ideas = {
 	}
 	rjp_land_of_petty_princes = {
 		global_manpower_modifier = 0.15
+		infantry_power = 0.10
 	}
 	marwari_horses = {
 		movement_speed = 0.1
@@ -14972,7 +14972,7 @@ RJP_ideas = {
 		stability_cost_to_declare_war = -1
 	}
 	rjp_expanded_artillery_arm = {
-		infantry_power = 0.10
+		cavalry_power = 0.10
 	}
 	rjp_monumental_architecture = {
 		build_cost = -0.1
@@ -15019,7 +15019,7 @@ NAG_ideas = {
 MER_ideas = {
 	start = {	
 		infantry_power = 0.1
-		discipline = 0.05
+		defensiveness = 0.15
 	}
 	bonus = {
 		war_exhaustion = -0.03		
@@ -15036,7 +15036,7 @@ MER_ideas = {
 		prestige = 1
 	}
 	mer_kumbhalgarh = {
-		defensiveness = 0.15
+		infantry_power = 0.1
 	}
 	mer_city_of_lakes = {
 		production_efficiency = 0.1
@@ -17718,12 +17718,12 @@ GZI_ideas = {
 
 AKS_ideas = {
 	start = {
-		governing_capacity_modifier = 0.15
+		governing_capacity_modifier = 0.1
 		discipline = 0.05
 	}
 	
 	bonus = {
-		global_manpower_modifier = 0.25
+		global_manpower_modifier = 0.2
 	}
 	
 	trigger = {
@@ -17748,12 +17748,11 @@ AKS_ideas = {
 	}
 	
 	aks_mediterranean_contacts = {
-		technology_cost = -0.05
 		fire_damage = 0.05
 	}
 	
 	aks_trade_hub = {
-		trade_efficiency = 0.15
+		trade_efficiency = 0.1
        fire_damage_received = -0.1
 	}
 	
@@ -17990,7 +17989,7 @@ JOL_ideas = {
 ZUL_ideas = {
 	start = {
 		army_tradition_from_battle = 1
-		land_forcelimit_modifier = 0.25
+		land_forcelimit_modifier = 0.15
 	}
 	
 	bonus = {
@@ -18006,7 +18005,7 @@ ZUL_ideas = {
 		stability_cost_modifier = -0.1
 	}
 	zul_the_ukubuthwa = {
-		manpower_recovery_speed = 0.2
+		manpower_recovery_speed = 0.1
 	}
 	zul_the_impi_warriors = {
 		infantry_power = 0.1
@@ -18024,7 +18023,7 @@ ZUL_ideas = {
 		governing_capacity_modifier = 0.1
 	}
 	zul_conquest_through_patronage = {
-		accept_vassalization_reasons = 10
+		discipline = 0.05
 	}
 }
 
@@ -18409,10 +18408,10 @@ SHY_ideas = {
 	free = yes
 	
 	renaissance_prince = {
-		idea_cost = -0.1
+		discipline = 0.05
 	}
 	patron_of_music = {
-		prestige = 1
+		global_manpower_modifier = 0.15
 	}
 	lowered_power_of_barons = {
 		development_cost = -0.1

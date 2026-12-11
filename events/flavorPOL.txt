@@ -2487,25 +2487,6 @@ country_event = { #Expanding the Quarter Army
 			duration = -1 
 		}
 	}
-	
-	option = { 
-		name = flavor_pol.27.dee
-		
-		trigger = { 
-			estate_loyalty = { 
-				estate = estate_cossacks 
-				loyalty = 60 
-			}
-			num_of_estate_privileges = {	
-				estate = estate_cossacks 
-				value = 5 
-			}
-		}
-		add_country_modifier = { 
-			name = pol_cavalry_with_state_modifier 
-			duration = -1 
-		}
-	}
 }
 
 country_event = { #Collegium Maius & the Growth of Thought

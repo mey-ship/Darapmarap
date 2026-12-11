@@ -117,7 +117,7 @@ country_decisions = {
 				limit = {
 					was_tag = HUN
 				}
-				override_country_name = Habsburg Empire
+				override_country_name = "Habsburg Empire"
 				set_country_flag = is_HUNGARY_AUSTRIA_flag
 				change_country_color = { 
 					color =  { 239 211 175 }

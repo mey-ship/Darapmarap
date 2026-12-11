@@ -909,8 +909,8 @@ kongo_conquest_missions_slot = {
 		position = 1
 		trigger = {
 			army_size_percentage = 1
-			has_mil_advisor = yes
-			else = {
+			OR = {
+				has_mil_advisor = yes
 				monthly_mil = 7
 			}
 		}

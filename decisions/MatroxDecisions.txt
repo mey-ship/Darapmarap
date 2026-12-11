@@ -1,16 +1,16 @@
 country_decisions = {
 
-		delbuild = {
+	delbuild = {
 		major = yes
 		potential = {
 			always = yes
-                  ai = no
+			ai = no
 		}
 		allow = {
 			always = yes
 		}
 		effect = {
-			country_event = { 
+			country_event = {
 				id = destroybuild_events.1
 			}
 		}
@@ -18,12 +18,13 @@ country_decisions = {
 			factor = 0
 		}
 	}
-	 kraken.31 = {
+
+	kraken.31 = {
 		major = yes
 		potential = {
-          is_year = 1489
-		  tag = SCO
-		NOT = { has_country_flag = kraken.311}
+			is_year = 1489
+			tag = SCO
+			NOT = { has_country_flag = kraken.311 }
 		}
 		allow = {
 			always = yes
@@ -35,46 +36,50 @@ country_decisions = {
 		ai_will_do = {
 			factor = 1
 		}
-	}	
-	 kraken.32 = {
+	}
+
+	kraken.32 = {
 		major = yes
 		potential = {
-          is_year = 1490
-		  tag = SCO
-		NOT = { has_country_flag = kraken.312}
+			is_year = 1490
+			tag = SCO
+			NOT = { has_country_flag = kraken.312 }
 		}
 		allow = {
 			always = yes
 		}
 		effect = {
-			country_event = { id = matrox_events.66}
+			country_event = { id = matrox_events.66 }
 			set_country_flag = kraken.312
-                        add_reform_desire = 1
+			add_reform_desire = 1
 		}
 		ai_will_do = {
 			factor = 1
 		}
 	}
+
 	sm_hire_recruitmaster = {
-			potential = {
-				ai = no
-				NOT = { has_country_flag = sm_hire_recruitmaster }
-			}
-			allow = {
-				ai = no
-			}
-			effect = {
-				add_years_of_income = -0.25
-				define_advisor  = { 
+		potential = {
+			ai = no
+			NOT = { has_country_flag = sm_hire_recruitmaster }
+		}
+		allow = {
+			ai = no
+		}
+		effect = {
+			add_years_of_income = -0.25
+			define_advisor = {
 				type = recruitmaster
 				skill = 2
 				discount = yes
-			}	
-				set_country_flag = sm_hire_recruitmaster
 			}
-		}	
-educate_ruler = {
+			set_country_flag = sm_hire_recruitmaster
+		}
+	}
+
+	educate_ruler = {
 		potential = {
+			ai = no
 			NOT = { government = republic }
 			NOT = { has_country_flag = matrox_educate_ruler }
 		}
@@ -227,7 +232,7 @@ educate_ruler = {
 				}
 			}
 			NOT = {
-				check_variable = { 
+				check_variable = {
 					which = matrox_educate_rulers_count
 					value = 3
 				}
@@ -253,10 +258,11 @@ educate_ruler = {
 	economic_golden_era = {
 		major = yes
 		potential = {
-			NOT = {has_country_flag = matrox_golden_eras }
+			ai = no
+			NOT = { has_country_flag = matrox_golden_eras }
 		}
 		allow = {
-		splendor = 150
+			splendor = 150
 		}
 		effect = {
 			add_country_modifier = {
@@ -266,12 +272,9 @@ educate_ruler = {
 			set_country_flag = matrox_golden_eras
 		}
 	}
-		sea_state_edicts_decision = {
+
+	sea_state_edicts_decision = {
 		major = yes
-		provinces_to_highlight = {
-			has_state_edict_enabled = yes
-			owned_by = ROOT
-		}
 		potential = {
 			ai = no
 			NOT = { has_country_flag = sea_state_edicts_flag }
@@ -298,8 +301,9 @@ educate_ruler = {
 			factor = 0
 		}
 	}
-		development_counter = {
-		color = { 166  0  0 }
+
+	development_counter = {
+		color = { 166 0 0 }
 		potential = { ai = no }
 		allow = {
 			if = {
@@ -332,22 +336,33 @@ educate_ruler = {
 			}
 		}
 	}
-		one_v_one_get_specific_advisor = {
+
+	one_v_one_get_specific_advisor = {
 		major = yes
-		potential = { one_v_one_starting_nation = no NOT = { has_country_flag = one_v_one_get_specific_advisor_flag } }
-		allow = { treasury = 33 }
+		potential = {
+			ai = no
+			NOT = { has_country_flag = one_v_one_get_specific_advisor_flag }
+		}
+		allow = {
+			treasury = 33
+		}
 		effect = {
 			set_country_flag = one_v_one_get_specific_advisor_flag
 			country_event = { id = one_v_one_mod.30 }
 		}
 		ai_will_do = { factor = 0 }
 	}
-		one_v_one_parliament_on_all_provinces = {
-		potential = { one_v_one_starting_nation = no has_parliament = yes any_owned_province = { has_seat_in_parliament = no } }
+
+	one_v_one_parliament_on_all_provinces = {
+		potential = {
+			ai = no
+			has_parliament = yes
+			any_owned_province = { has_seat_in_parliament = no }
+		}
 		allow = {
 			custom_trigger_tooltip = {
 				tooltip = one_v_one_parliament_on_all_provinces_tt
-				any_owned_province = { has_seat_in_parliament = no } 
+				any_owned_province = { has_seat_in_parliament = no }
 			}
 		}
 		effect = {
@@ -356,6 +371,25 @@ educate_ruler = {
 		}
 		ai_will_do = { factor = 0 }
 	}
-} 
+}
 
+country_decisions = {
 
+	spend_splendor_reform_progress = {
+		color = { 128 0 128 }
+		potential = {
+			ai = no
+		}
+		allow = {
+			splendor = 800
+		}
+		effect = {
+			add_splendor = -800
+			change_government_reform_progress = 50
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+}

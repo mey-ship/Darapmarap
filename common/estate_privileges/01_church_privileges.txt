@@ -684,10 +684,9 @@ estate_church_inwards_perfection = {
 		}
 	}
 	modifier_by_land_ownership = {
-		development_cost = -0.33
 		global_tax_modifier = 0.33
 		production_efficiency = 0.33
-		manpower_in_true_faith_provinces = 0.33
+		manpower_in_true_faith_provinces = 0.2
 		core_creation = 1
 		province_warscore_cost = 2
 	}
@@ -2493,67 +2492,6 @@ estate_church_japanese_christian_communities_privilege = {
 }
 
 #Domination generic Estate Privileges
-estate_church_development_of_temples = {
-	icon = privilege_religious
-	loyalty = 0.1
-	influence = 0.05
-	max_absolutism = -5
-	conditional_modifier = { trigger = { has_absolutism_reduction_for_estate_privileges = yes } modifier = { max_absolutism = 1 } }
-	is_valid = {
-		has_dlc = "Domination"
-	}
-	on_granted = {
-		custom_tooltip = estate_church_development_of_temples_gt
-		tooltip = {
-			add_province_modifier = {
-				name = estate_church_development_of_temples_mod
-				duration = -1
-			}
-		}
-	}
-	on_revoked = {
-		custom_tooltip = estate_church_development_of_temples_rt
-	}
-	on_granted_province = {
-		if = {
-			limit = {
-				OR = {
-					has_owner_religion = yes
-					has_owner_harmonized_religion = yes
-					has_owner_secondary_religion = yes
-				}
-				has_tax_building_trigger = yes
-			}
-			add_province_modifier = {
-				name = estate_church_development_of_temples_mod
-				duration = -1
-			}
-		}
-	}
-	on_invalid_province = {
-		if = {
-			limit = { has_province_modifier = estate_church_development_of_temples_mod }
-			remove_province_modifier = estate_church_development_of_temples_mod
-		}
-	}
-	on_revoked_province = {
-		if = {
-			limit = { has_province_modifier = estate_church_development_of_temples_mod }
-			remove_province_modifier = estate_church_development_of_temples_mod
-		}
-	}
-
-	mechanics = {
-		no_estate_crownland_loss_from_developing
-	}
-	conditional_modifier = {
-		trigger = { has_government_mechanic = russian_modernization_mechanic }
-		modifier = { monthly_russian_modernization = -0.03 }
-	}
-	ai_will_do = {
-		factor = 0
-	}
-}
 estate_church_expand_the_theology = {
 	icon = privilege_missionary
 	loyalty = 0.0

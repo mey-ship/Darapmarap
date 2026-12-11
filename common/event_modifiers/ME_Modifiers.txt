@@ -103,11 +103,11 @@ swi_tales_of_legends_modifier = {
 	prestige_from_land = 1
 }
 swi_canton_republican_ties_modifier = {
-	land_forcelimit = 1
-	development_cost = -0.02
-	advisor_cost = -0.02
-	republican_tradition = 0.10
-	vassal_income = 0.05
+	land_forcelimit = 0.75
+	development_cost = -0.0125
+	advisor_cost = -0.0125
+	republican_tradition = 0.05
+	vassal_income = 0.025
 }
 
 swi_bastion_catholicism_modifier = {

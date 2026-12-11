@@ -934,6 +934,7 @@ country_event = {
 	picture = DIPLOMACY_eventPicture
 	
 	trigger = {
+		always = no
 		tag = RUS
 		event_target:EmperorOfChina = {
 			exists = yes

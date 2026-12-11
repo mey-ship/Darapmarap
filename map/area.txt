@@ -1386,7 +1386,7 @@ cyrenaica_area = { #5
 }
 
 fezzan_area = { #4
-	2448 2449 2474 4567 4944
+	2448 2449 2474 4567 
 }
 
 tunisia_area = { #5
@@ -1418,7 +1418,7 @@ ouled_nail_area = { #3
 }
 
 north_saharan_area = { #5
-	352 2450 2456 2457 2472 4945
+	352 2450 2456 2457 2472 4945 4944
 }
 
 tafilalt_area = { #3

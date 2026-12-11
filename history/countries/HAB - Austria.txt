@@ -9,6 +9,9 @@ historical_friend = HUN
 historical_rival = TUR
 historical_rival = FRA
 national_focus = ADM
+add_truce_with = HUN
+add_truce_with = BRA
+add_truce_with = HES
 
 add_accepted_culture = slovene
 

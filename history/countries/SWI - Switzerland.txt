@@ -7,6 +7,9 @@ primary_culture = swiss
 capital = 165 # Bern
 add_army_professionalism = 0.1
 
+add_truce_with = HAB
+add_truce_with = HES
+
 1420.1.1 = {
 	monarch = {
 		name = "Die Tagsatzung"

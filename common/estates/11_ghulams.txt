@@ -243,8 +243,6 @@ estate_ghulams = {
 
 	privileges = {
 		estate_ghulams_land_rights
-		estate_ghulams_military
-		estate_ghulams_advisor
 		estate_ghulams_loyalty_privilege
 		estate_ghulams_levies
 		estate_ghulams_levies_non_muslims

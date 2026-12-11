@@ -7564,19 +7564,19 @@ reset_parliament_debate_modifier = {
 }
 
 organised_through_bishops_aspect_modifier = {
-	build_cost = -0.1
+	build_cost = -0.05
 }
 priests_may_marry_aspect_modifier = {
 	tolerance_own = 1 
 }
 adult_baptism_aspect_modifier = {
-	manpower_in_true_faith_provinces = 0.1
+	manpower_in_true_faith_provinces = 0.05
 }
 holy_sacraments_aspect_modifier = {
 	morale_damage = 0.05
 }
 saints_accept_prayers_aspect_modifier = {
-	army_tradition_from_battle = 1
+	army_tradition_from_battle = 0.5
 }
 icons_images_aspect_modifier = {
 	same_culture_advisor_cost = -0.1
@@ -7594,7 +7594,7 @@ individual_creeds_aspect_modifier = {
 	advisor_pool = 2 
 }
 allow_usury_aspect_modifier = {
-	interest = -0.5
+	#interest = -0.5
 }
 translated_bibles_aspect_modifier = {
 	institution_spread_from_true_faith = 0.25
@@ -10767,7 +10767,7 @@ expelling_heretics = {
 
 anglican_militarized_church_aspect = {
 	land_morale = 0.1
-	shock_damage_received = -0.1
+	fire_damage_received = -0.05
 }
 
 # Indian Estates

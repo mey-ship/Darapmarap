@@ -59,7 +59,6 @@ Merc_payments = {
 }
 
 spa_two_front_war_buff = {
-    icon = being_in_debt
 
     potential = {
         tag = CAS
@@ -186,7 +185,6 @@ has_opinion = {
 	}
 
 	son_two_front_war_buff = {
-    icon = being_in_debt
 
     potential = {
         tag = SON

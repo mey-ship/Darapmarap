@@ -116,16 +116,16 @@ colonial_alaska = {
 	}
 }
 
-#colonial_canada = { }
-#colonial_eastern_america = { }
-#colonial_louisiana = { }
-#colonial_california = { }
-#colonial_mexico = { }
-#colonial_the_carribean = { }
-#colonial_colombia = { }
-#colonial_peru = { }
-#colonial_la_plata = { }
-#colonial_brazil = {
+#colonial_canada = { color = { 100 100 100 } }
+#colonial_eastern_america = { color = { 100 100 100 } }
+#colonial_louisiana = { color = { 100 100 100 } }
+#colonial_california = { color = { 100 100 100 } }
+#colonial_mexico = { color = { 100 100 100 } }
+#colonial_the_carribean = { color = { 100 100 100 } }
+#colonial_colombia = { color = { 100 100 100 } }
+#colonial_peru = { color = { 100 100 100 } }
+#colonial_la_plata = { color = { 100 100 100 } }
+#colonial_brazil = { color = { 100 100 100 } }
 
 # Australia
 colonial_australia = {

@@ -12,26 +12,6 @@ eng_heir = {
 	}
 	heir_chance = -2
 }
-jpn_siege = {
-	potential = {
-		OR = {
-		tag = UES
-		tag = ODA
-		tag = SMZ
-		}
-	}
-	
-	trigger = {
-		NOT  = { is_year = 1480}
-	OR = {
-	tag = UES
-	tag = ODA
-	tag = SMZ
-	}
-	
-	}
-	siege_ability = 0.33
-}
 War_chest = {
 	potential = {
 		ROOT = {

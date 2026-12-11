@@ -515,10 +515,6 @@ TUN_missions_2 = {
 			}
 		}
 		effect = {
-			TUN_enable_colonize_tuat_decision = yes
-			
-			custom_tooltip = " "
-			
 			346 = {
 				add_local_autonomy = -50
 				add_province_modifier = {

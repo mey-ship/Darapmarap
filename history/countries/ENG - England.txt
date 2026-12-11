@@ -9,6 +9,8 @@ religion = catholic
 capital = 236 # London
 national_focus = DIP
 
+add_truce_with = FLA
+
 change_estate_land_share = {
 	estate = estate_church
 	share = -10

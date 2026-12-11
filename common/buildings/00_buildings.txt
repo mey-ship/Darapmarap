@@ -859,7 +859,6 @@ courthouse = {
 		#local_state_maintenance_modifier = -0.1
 		local_autonomy = -0.1
 		local_governing_cost = -0.175
-		local_governing_cost_increase = -5
 		local_friendly_movement_speed = 0.1
 		allowed_num_of_buildings = 1
 		#local_development_cost = -0.05
@@ -2416,7 +2415,6 @@ town_hall = {
 		local_governing_cost = -0.350
 		allowed_num_of_buildings = 1
 		local_friendly_movement_speed = 0.2
-		local_governing_cost_increase = -10
 		#local_development_cost = -0.05
 		}
 	on_built = {
@@ -3904,7 +3902,6 @@ state_house = {
 	modifier = {
 		statewide_governing_cost = -0.15
 		min_local_autonomy = -5
-		local_governing_cost_increase = -25
 		local_governing_cost = -0.25	
 
 	}

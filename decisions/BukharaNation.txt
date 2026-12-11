@@ -61,7 +61,7 @@ country_decisions = {
 				limit = {
 					NOT = { government_rank = 2 }
 				}
-				set_government_rank = 2
+				set_government_rank = 3
 			}
 			add_prestige = 25
 			if = {
@@ -89,7 +89,7 @@ country_decisions = {
 			}
 			if = {
 				limit = { is_revolutionary = no }
-				add_government_reform = iqta
+				add_government_reform = bukhara_khanate_reform
 			}
 			change_technology_group = muslim
 			change_unit_type = muslim

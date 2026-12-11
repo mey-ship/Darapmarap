@@ -2571,8 +2571,9 @@ subutais_strategies_reform = {
 		}
 	}
 	modifiers = {
-		leader_siege = 1
-		artillery_cost = -0.1
+		leader_land_shock = 1
+		cavalry_flanking = 0.1
+		cavalry_power = 0.05
 	}
 	
 	ai = {
