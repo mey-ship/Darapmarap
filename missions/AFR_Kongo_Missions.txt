@@ -544,7 +544,6 @@ kongo_choose_path_missions_slot = {
 			OR = {
 				superregion = southern_africa_superregion
 				region = niger_region
-				region = guinea_region
 			}
 			owner = {
 				capital_scope = {
@@ -580,18 +579,6 @@ kongo_choose_path_missions_slot = {
 					}
 					type = all
 				}
-				guinea_region = {
-					OR = {
-						is_empty = yes
-						owner = {
-							OR = {
-								is_subject_of = ROOT
-								capital_scope = { NOT = { continent = europe } }
-							}
-						}
-					}
-					type = all
-				}
 			}
 		}
 		effect = {
@@ -614,6 +601,7 @@ kongo_choose_path_missions_slot = {
 		position = 6
 		trigger = {
 			religious_unity = 0.9
+			mil_tech = 20
 			stability = 3
 			NOT = { num_of_rebel_armies = 1 }
 			NOT = { num_of_rebel_controlled_provinces = 1 }
@@ -636,6 +624,8 @@ kongo_choose_path_missions_slot = {
 				name = kon_defender_of_africa
 				duration = -1
 			}
+			change_unit_type = western
+			change_technology_group = western
 		}
 		ai_weight = {
 			factor = 75	#Default

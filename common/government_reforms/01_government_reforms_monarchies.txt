@@ -84,7 +84,10 @@ bukhara_khanate_reform = {
 	nation_designer_cost = 20
 	modifiers = {
 		cavalry_cost = -0.1
+		cav_to_inf_ratio = 0.1
 		years_of_nationalism = -5
+		has_banners = yes
+		amount_of_banners = 0.5
 	}
 	government_abilities = {
 		tribal_federation_mechanic
@@ -2280,6 +2283,9 @@ al_andalusia_government = {
 		idea_cost = -0.1
 		tolerance_of_heathens_capacity = 2
 		tolerance_heathen = 1
+		has_samurai = yes
+		allowed_samurai_fraction = 0.15
+		amount_of_samurai = 15
 	}
 	conditional = {
 		allow = { has_dlc = "Cradle of Civilization" }

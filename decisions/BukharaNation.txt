@@ -45,9 +45,6 @@ country_decisions = {
 			442 = {						#Bukhara				
 				is_state = yes
 			}
-			NOT = { 
-				overlord_of = SIB
-			}
 		}
 		effect = {
 			set_country_flag = bukharan_nation

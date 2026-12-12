@@ -1072,4 +1072,36 @@ mutapa_modernize_missions_slot = {
 			factor = 75	#Default
 		}
 	}
+	#Westernize Military
+	zim_western_military = {
+		icon = mission_levantine_restoration
+		required_missions = { zim_learn_from_the_nguni }
+		position = 5
+		provinces_to_highlight = {
+			OR = {
+				region = east_africa_region
+				region = south_africa_region
+			}
+			NOT = { owned_by = ROOT }
+		}
+		trigger = {
+			army_professionalism = 0.75
+			mil_tech = 20
+			east_africa_region = {
+				type = all
+				owned_by = ROOT
+			}
+			south_africa_region = {
+				type = all
+				owned_by = ROOT
+			}
+		}
+		effect = {
+			change_unit_type = western
+			change_technology_group = western
+		}
+		ai_weight = {
+			factor = 75
+		}
+	}
 }

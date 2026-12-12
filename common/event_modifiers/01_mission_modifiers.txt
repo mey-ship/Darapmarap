@@ -12242,9 +12242,9 @@ ITA_integration_with_southern_france = {
 }
 
 ITA_unity = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_prosperity_growth = 0.33
-	trade_goods_size_modifier = 0.15
+	trade_goods_size_modifier = 0.1
 }
 
 ITA_allow_galleasses = {
