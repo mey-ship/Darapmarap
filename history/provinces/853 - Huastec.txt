@@ -1,14 +1,13 @@
+trade_goods = unknown
 #853 - Huastec
 
 culture = aztek 
 religion = nahuatl
 capital = "Tlapacoyan"
-trade_goods = cotton 
 hre = no 
 base_tax = 3 
 base_production = 3
 base_manpower = 1 
-is_city = yes
 
 
 
@@ -20,11 +19,11 @@ discovered_by = mesoamerican
 1519.1.1 = { discovered_by = SPA } 
 
 1521.8.13 = {
-	owner = SPA 
-	controller = SPA
-	add_core = SPA
 	religion = catholic
 	culture = castillian
 } # The last Aztec emperor surrendered, end of the Aztec Empire
-1810.9.16 = { owner = MEX add_core = MEX controller = SPA } # Mexican War of Independence
-1812.8.10 = { controller = MEX } # Conquered by José María Morelos
+1810.9.16 = { } # Mexican War of Independence
+1812.8.10 = { } # Conquered by José María Morelos
+native_size = 5
+native_ferocity = 1
+native_hostileness = 2

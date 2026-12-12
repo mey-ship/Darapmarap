@@ -3,7 +3,7 @@
 culture = lao
 religion = animism
 capital = "Luang Namtha"
-trade_goods = copper
+trade_goods = unknown
 hre = no
 base_tax = 3 
 base_production = 3

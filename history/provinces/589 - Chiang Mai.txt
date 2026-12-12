@@ -3,7 +3,7 @@
 culture = northern_thai
 religion = buddhism
 capital = "Chiang Mai"
-trade_goods = ivory 
+trade_goods = unknown 
 hre = no
 base_tax = 7
 base_production = 5

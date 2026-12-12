@@ -1,9 +1,9 @@
+trade_goods = unknown
 # - Poya
 
 culture = patagonian
 religion = animism
 capital = "Poya"
-trade_goods = unknown
 hre = no
 base_tax = 1 
 base_production = 1

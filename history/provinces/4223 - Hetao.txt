@@ -3,7 +3,7 @@
 culture = mongol
 religion = vajrayana
 capital = "Otog"
-trade_goods = livestock
+trade_goods = unknown
 hre = no
 base_tax = 1 
 base_production = 1

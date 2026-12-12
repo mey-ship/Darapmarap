@@ -3,7 +3,7 @@
 culture = khalkha
 religion = tengri_pagan_reformed
 capital = "Qaraqorum"
-trade_goods = cloth
+trade_goods = unknown
 hre = no
 base_tax = 3 
 base_production = 3

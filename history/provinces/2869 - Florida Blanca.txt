@@ -1,9 +1,9 @@
+trade_goods = unknown
 # - Florida Blanca
 
 culture = patagonian
 religion = animism
 capital = "Florida Blanca"
-trade_goods = unknown
 hre = no
 base_tax = 1 
 base_production = 1

@@ -1,12 +1,11 @@
+trade_goods = unknown
 # No previous file for Chortli
 
 
-is_city = yes
 
 culture = highland_mayan
 religion = mesoamerican_religion
 capital = "Chortli"
-trade_goods = naval_supplies
 hre = no
 base_tax = 1 
 base_production = 1
@@ -24,12 +23,9 @@ discovered_by = mesoamerican
 
 1524.1.1 = {
 	capital = "Triunfo de la Cruz"
-	owner = SPA 
-	controller = SPA
-	add_core = SPA
 	culture = castillian
 	religion = catholic
 } # Founded by de Olid
 1525.1.1 = { capital = "La Navidad" } #New settlement by Cortez
 1536.1.1 = { capital = "Puerto de Caballos" } #New name again
-1810.9.16 = { owner = MEX add_core = MEX controller = SPA } # Mexican War of Independence
+1810.9.16 = { } # Mexican War of Independence

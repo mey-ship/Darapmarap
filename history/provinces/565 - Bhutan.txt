@@ -3,7 +3,7 @@
 culture = tibetan
 religion = vajrayana
 #capital = "Thimbu"
-trade_goods = wool
+trade_goods = unknown
 hre = no
 base_tax = 2 
 base_production = 2

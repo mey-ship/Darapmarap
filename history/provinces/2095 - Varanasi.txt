@@ -2,7 +2,7 @@
 culture = bihari
 religion = "hinduism"
 capital = "Varanasi"
-trade_goods = silk
+trade_goods = unknown
 base_tax = 4
 base_production = 4
 base_manpower = 2

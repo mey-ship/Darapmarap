@@ -1,3 +1,4 @@
+trade_goods = unknown
 #829 - Magdalena
 
 culture = muisca
@@ -7,7 +8,6 @@ discovered_by = south_american
 discovered_by = MCA
 religion = animism
 capital = "Tairo"
-trade_goods = coffee
 hre = no
 base_tax = 1 
 base_production = 1
@@ -23,16 +23,10 @@ native_hostileness = 3
 1516.1.23 = { discovered_by = SPA }
 
 1525.1.1 = {
-	owner = SPA
-	controller = SPA
-	add_core = SPA
 	capital = "Santa Marta"
 	culture = castillian
 	religion = catholic
 } # Founded by Rodrigo de Bastidas
 1810.7.20 = {
-	owner = COL
-	controller = COL
-	add_core = COL
 } # Colombia declares independence
 1819.8.7 = { remove_core = SPA } # Colombia's independence is recongnized

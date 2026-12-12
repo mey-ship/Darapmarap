@@ -3,7 +3,7 @@
 culture = central_thai
 religion = buddhism
 capital = "Phitsanulok"
-trade_goods = livestock
+trade_goods = unknown
 hre = no
 base_tax = 4 
 base_production = 4

@@ -1,9 +1,9 @@
+trade_goods = unknown
 #871 - Pomo
 
 culture = chinook
 religion = totemism
 capital = "Pomo" 
-trade_goods = unknown 
 hre = no 
 base_tax = 1 
 base_production = 1
@@ -22,11 +22,6 @@ discovered_by = north_american
 1786.1.1 = { discovered_by = FRA } # Jean Francois la Perouse
 
 1812.1.1 = {
-	owner = RUS
-	controller = RUS
-	add_core = RUS
-	is_city = yes
-	trade_goods = wool
 	culture = russian
 	religion = orthodox
 } # Fort Ross

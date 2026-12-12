@@ -1,10 +1,10 @@
+trade_goods = unknown
 # No previous file for Tkaronto
 
 
 culture = huron
 religion = totemism
 capital = "Tahontaenrat"
-trade_goods = tobacco #nearby Petuns were called the Tobacco indians
 hre = no
 base_tax = 2
 base_production = 2
@@ -21,16 +21,10 @@ discovered_by = north_american
 1629.1.1 = { discovered_by = ENG }
 
 1649.1.1 = {
- 	owner = ---
-	controller = ---
 	remove_core = TAH
 	culture = iroquois
-	tribal_owner = SEN
 } #Taken by Iroquois in Beaver Wars.
 1701.8.4 = {
-	owner = FRA
-	controller = FRA
-	add_core = FRA
 	culture = cosmopolitan_french
 	religion = catholic
 } #Great Peace of Montreal, French and allies dominant in this area
@@ -38,9 +32,6 @@ discovered_by = north_american
 	capital = "Fort Rouillé"
 }
 1763.2.10 = {
-	owner = GBR
-	controller = GBR
-	add_core = GBR
 	remove_core = FRA
 } # Treaty of Paris - ceded to Britain, France gave up its claim
 1783.1.1 = {

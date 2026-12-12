@@ -3,7 +3,7 @@
 culture = mongol
 religion = vajrayana
 capital = "Xilin Gol"
-trade_goods = livestock
+trade_goods = unknown
 hre = no
 base_tax = 2 
 base_production = 2

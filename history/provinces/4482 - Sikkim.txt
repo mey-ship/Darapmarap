@@ -3,7 +3,7 @@
 culture = nepali
 religion = vajrayana
 capital = "Yuksom"
-trade_goods = wool
+trade_goods = unknown
 hre = no
 base_tax = 1
 base_production = 1

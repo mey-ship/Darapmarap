@@ -1,9 +1,9 @@
+trade_goods = unknown
 # 2022 - Haida
 
 culture = haida
 religion = totemism 
 capital = "Haida"
-trade_goods = fish
 hre = no 
 base_tax = 1 
 base_production = 1 

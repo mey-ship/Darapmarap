@@ -1,7 +1,7 @@
 culture = central_thai
 religion = buddhism
 capital = "Kanchanaburi"
-trade_goods = ivory
+trade_goods = unknown
 hre = no
 base_tax = 2
 base_production = 2

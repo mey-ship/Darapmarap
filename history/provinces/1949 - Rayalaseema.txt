@@ -3,7 +3,7 @@
 culture = telegu
 religion = hinduism
 capital = "Penukonda"
-trade_goods = cotton
+trade_goods = unknown
 hre = no
 base_tax = 3
 base_production = 3

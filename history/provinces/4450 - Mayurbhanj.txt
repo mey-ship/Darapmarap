@@ -3,7 +3,7 @@
 culture = garjati
 religion = hinduism
 capital = "Mayurbhanj"
-trade_goods = iron
+trade_goods = unknown
 hre = no
 base_tax = 1 
 base_production = 1

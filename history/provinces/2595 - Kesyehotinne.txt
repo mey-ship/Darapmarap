@@ -1,9 +1,9 @@
+trade_goods = unknown
 # No previous file for Kesyehotinne
 
 culture = chipewyan
 religion = totemism
 capital = "Kesyehotinne"
-trade_goods = unknown
 hre = no
 base_tax = 1 
 base_production = 1
@@ -20,11 +20,6 @@ discovered_by = north_american
 1707.5.12 = { discovered_by = GBR }
 
 1776.1.1 = {
-	owner = GBR
-	controller = GBR
-	add_core = GBR
-	is_city = yes
 	culture = english
 	religion = protestant 
-	trade_goods = fur 
 } #Ile a la Crosse post

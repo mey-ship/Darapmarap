@@ -2,7 +2,7 @@
 culture = bihari
 religion = "hinduism"
 capital = "Ghazipur"
-trade_goods = cloth
+trade_goods = unknown
 base_tax = 3
 base_production = 3
 base_manpower = 2

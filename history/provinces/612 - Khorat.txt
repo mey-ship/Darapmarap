@@ -3,7 +3,7 @@
 culture = khmer
 religion = buddhism
 capital = "Khorat"
-trade_goods = silk
+trade_goods = unknown
 hre = no
 base_tax = 2 
 base_production = 2

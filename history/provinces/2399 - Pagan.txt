@@ -3,7 +3,7 @@
 culture = burmese
 religion = buddhism
 capital = "Pagan"
-trade_goods = tropical_wood
+trade_goods = unknown
 hre = no
 base_tax = 4 
 base_production = 4

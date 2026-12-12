@@ -2,7 +2,7 @@
 culture = oirats
 religion = sunni
 capital = "Urzhar"
-trade_goods = salt
+trade_goods = unknown
 base_tax = 1
 base_production = 2
 base_manpower = 3

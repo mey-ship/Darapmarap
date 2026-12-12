@@ -2769,7 +2769,7 @@ ITA_non_conquest_3 = {
 		effect = {
 			add_country_modifier = {
 				name = ita_italian_prosperity
-				duration = 10950
+				duration = 5475
 			}
 			
 			custom_tooltip = ITA_spread_base_tax_and_base_production

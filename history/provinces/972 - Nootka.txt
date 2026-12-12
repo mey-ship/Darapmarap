@@ -1,3 +1,4 @@
+trade_goods = unknown
 #972 - Nootka
 
 latent_trade_goods = {
@@ -7,7 +8,6 @@ latent_trade_goods = {
 culture = aleutian
 religion = totemism
 capital = "Nootka"
-trade_goods = unknown
 hre = no
 base_tax = 1
 base_production = 1

@@ -1,9 +1,9 @@
+trade_goods = unknown
 # No previous file for Kumeyaay
 
 culture = piman
 religion = totemism
 capital = "Kumeyaay"
-trade_goods = unknown
 hre = no
 base_tax = 3
 base_production = 2
@@ -19,18 +19,11 @@ discovered_by = north_american
 1533.1.1 = { discovered_by = SPA }
 
 1769.1.1 = {
-	owner = SPA
-	controller = SPA
-	is_city = yes
 	culture = castillian
 	religion = catholic	
-	trade_goods = grain
 } # Colonists began to arrive
 1775.1.1 = { unrest = 4 } # The natives rebelled
 1776.1.1 = { unrest = 0 }
-1794.1.1 = { add_core = SPA }
+1794.1.1 = { }
 1810.9.16 = {
-	owner = MEX
-	add_core = MEX
-	controller = SPA
 } # Mexican War of Independence

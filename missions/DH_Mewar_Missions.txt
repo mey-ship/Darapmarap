@@ -920,14 +920,6 @@ mer_gondwana = {
 				type = all
 				country_or_non_sovereign_subject_holds = ROOT
 			}
-			baghelkhand_area = {
-				type = all
-				country_or_non_sovereign_subject_holds = ROOT
-			}
-			bundelkhand_area = {
-				type = all
-				country_or_non_sovereign_subject_holds = ROOT
-			}
 		}
 		effect = {
 			upper_mahanadi_area = {

@@ -3,7 +3,7 @@
 culture = uyghur
 religion = sunni
 capital = "Balikul"
-trade_goods = grain
+trade_goods = unknown
 hre = no
 base_tax = 2
 base_production = 2

@@ -1,10 +1,10 @@
+trade_goods = unknown
 #749 - Maranhao
 
 culture = ge
 discovered_by = south_american
 religion = animism
 capital = "Maranhao"
-trade_goods = unknown
 hre = no
 base_tax = 3
 base_production = 3
@@ -22,31 +22,19 @@ native_hostileness = 3
 1594.1.1 = { discovered_by = FRA }
 
 1612.1.1 = {
-	owner = FRA
-	controller = FRA
-	add_core = FRA
 	capital = "Saint Louis"
-	is_city = yes
 	religion = catholic
 	culture = cosmopolitan_french
-	trade_goods = tropical_wood
 } # Founded by the French
 1615.1.1 = {
-	owner = POR
-	controller = POR
-	add_core = POR
 	remove_core = FRA
 	culture = portugese
 	capital = "São Luis"
 } # Conquered by Portugal, the French are expelled, and Saint Louis is renamed
-1641.1.1 = {	owner = NED
-	controller = NED
-	culture = dutch
+1641.1.1 = {		culture = dutch
 	religion = reformed
 } # Held by the Dutch
-1644.1.1 = {	owner = POR
-	controller = POR
-	culture = portugese
+1644.1.1 = {		culture = portugese
 	religion = catholic	  	
 }
 1677.1.1 = { unrest = 5 } # Jesuits are expelled from Maranhao

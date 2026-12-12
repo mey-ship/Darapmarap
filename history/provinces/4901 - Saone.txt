@@ -1,10 +1,10 @@
+trade_goods = unknown
 # No previous file for Saone
 
 
 culture = dakota
 religion = totemism
 capital = "Saone"
-trade_goods = unknown
 hre = no
 base_tax = 3
 base_production = 2
@@ -16,9 +16,5 @@ native_hostileness = 6
 discovered_by = north_american
 
 1710.1.1 = {
-	owner = ---
-	controller = ---
-	is_city = no
-	tribal_owner = SIO
 }
 

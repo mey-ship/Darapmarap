@@ -2,7 +2,7 @@
 culture = marathi
 religion = hinduism
 capital = "Kolhapur"
-trade_goods = naval_supplies
+trade_goods = unknown
 base_tax = 4
 base_production = 4
 base_manpower = 2

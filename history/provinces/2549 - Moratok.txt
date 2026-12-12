@@ -1,3 +1,4 @@
+trade_goods = unknown
 # 2549 - Moratok
 
 latent_trade_goods = {
@@ -7,7 +8,6 @@ latent_trade_goods = {
 culture = powhatan
 religion = totemism
 capital = "Moratok"
-trade_goods = unknown
 hre = no
 base_tax = 1 
 base_production = 1
@@ -20,13 +20,9 @@ native_hostileness = 2
 
 discovered_by = north_american
 
-1444.1.1 = { tribal_owner = TSC }
+1444.1.1 = { }
 1607.1.1 = { discovered_by = ENG } # John Smith
 1755.1.1 = {
-	owner = GBR
-	controller = GBR
-	add_core = GBR
-	trade_goods = tobacco
 	culture = english
 	religion = protestant 
 }
@@ -35,9 +31,6 @@ discovered_by = north_american
 	unrest = 6
 } # Growing unrest
 1776.7.4 = {
-	owner = USA
-	controller = USA
-	add_core = USA
 	culture = american
 } # Declaration of independence
 1782.11.1 = { remove_core = GBR unrest = 0 } # Preliminary articles of peace, the British recognized American independence

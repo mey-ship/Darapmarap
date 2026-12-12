@@ -4,7 +4,7 @@
 culture = yura
 religion = dreamtime
 capital = "Kaurna"
-trade_goods = fish
+trade_goods = unknown
 hre = no
 
 base_tax = 3 

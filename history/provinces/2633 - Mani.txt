@@ -1,10 +1,9 @@
+trade_goods = unknown
 # No previous file for Mani
 
 culture = yucatec
-is_city = yes
 religion = mesoamerican_religion
 capital = "Ceh Pech"
-trade_goods = cocoa
 hre = no
 base_tax = 4 
 base_production = 4
@@ -21,10 +20,7 @@ discovered_by = mesoamerican
 1517.1.1 = { discovered_by = SPA }
 
 1542.1.23 = {
-	owner = SPA
-	controller = SPA
-	add_core = SPA
 	culture = castillian
 	religion = catholic
 } # the lord of Mani submits peacefully to the Spanish and converts
-1810.9.16 = { owner = MEX add_core = MEX controller = SPA } # Mexican War of Independence
+1810.9.16 = { } # Mexican War of Independence

@@ -1,10 +1,9 @@
+trade_goods = unknown
 #838 - Mosquito
 
-is_city = yes
 culture = miskito 
 religion = animism 
 capital = "Mosquito" 
-trade_goods = coffee
 hre = no 
 base_tax = 1 
 base_production = 1
@@ -22,9 +21,6 @@ discovered_by = mesoamerican
 1516.1.23 = { discovered_by = SPA }
 
 1740.1.1 = {
-	owner = GBR
-	controller = GBR
-	add_core = GBR
 	religion = protestant
 	culture = english
 } # Treaty of Friendship & Alliance, British protectorate 

@@ -3,7 +3,7 @@
 culture = telegu
 religion = hinduism
 capital = "Devarakonda"
-trade_goods = iron
+trade_goods = unknown
 hre = no
 base_tax = 3
 base_production = 3

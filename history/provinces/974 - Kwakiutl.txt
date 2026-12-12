@@ -1,9 +1,9 @@
+trade_goods = unknown
 #974 - Kwakiutl
 
 culture = aleutian
 religion = totemism
 capital = "Kwakiutl"
-trade_goods = unknown 
 hre = no
 base_tax = 1
 base_production = 1

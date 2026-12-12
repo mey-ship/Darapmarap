@@ -1,3 +1,4 @@
+trade_goods = unknown
 #757 - Ilheus
 
 
@@ -6,7 +7,6 @@ discovered_by = south_american
 religion = animism
 capital = "Ilheus"
 
-trade_goods = cocoa
 hre = no
 base_tax = 2
 base_production = 4
@@ -17,21 +17,13 @@ native_hostileness = 2
 
 1500.4.23 = { discovered_by = POR } # Pedro Álvares Cabral
 1534.6.26 = {
-	owner = POR
-	controller = POR
-	add_core = POR
 	culture = portugese
 }
 1624.5.1 = {
-	owner = NED
-	controller = NED
-	add_core = NED
 	culture = dutch
 	religion = reformed	
 } # Dutch control
 1625.4.1 = {
-	owner = POR
-	controller = POR
 	remove_core = NED
 	culture = portugese
 	religion = catholic

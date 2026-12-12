@@ -3,7 +3,7 @@
 capital = "Karur"
 culture = tamil
 religion = hinduism
-trade_goods = incense #Sandalwood
+trade_goods = unknown #Sandalwood
 hre = no
 base_tax = 2
 base_production = 2

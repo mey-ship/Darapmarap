@@ -1,9 +1,9 @@
+trade_goods = unknown
 #2573 - Placientia
 
 culture = innu
 religion = totemism
 capital = "Placentia"
-trade_goods = unknown
 hre = no
 base_tax = 1 
 base_production = 3
@@ -23,21 +23,13 @@ discovered_by = north_american
 }
 1534.1.1 = { discovered_by = FRA } # Jacques Cartier	
 1620.1.1 = {
-	owner = FRA
-	controller = FRA
-	add_core = FRA
-	is_city = yes
 	culture = cosmopolitan_french
 	religion = catholic
-	trade_goods = fish
 } # French fishermen dominate the southern coast and northern peninsula
 1655.1.1 = { capital = "Plaisance" } #Actually in Beothuk, but was the French capital, so in the French province
 1713.4.11 = {
-	owner = GBR
-	controller = GBR
 	capital = "Placentia"
 	culture = english
 	religion = protestant
-	add_core = GBR
 	remove_core = FRA
 } #Treaty of Utrecht, France abandon its half of Newfoundland

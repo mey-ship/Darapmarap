@@ -3,7 +3,7 @@
 culture = chimin
 religion = confucianism
 capital = "Fuzhou"
-trade_goods = tea
+trade_goods = unknown
 hre = no
 base_tax = 8 
 base_production = 8

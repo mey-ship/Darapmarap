@@ -3,7 +3,7 @@
 culture = tibetan
 religion = vajrayana
 capital = "Nyingchi"
-trade_goods = grain
+trade_goods = unknown
 hre = no
 base_tax = 1 
 base_production = 1

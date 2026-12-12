@@ -3,7 +3,7 @@
 culture = jianghuai
 religion = confucianism
 capital = "Yangzhou"
-trade_goods = salt
+trade_goods = unknown
 hre = no
 base_tax = 12 
 base_production = 12

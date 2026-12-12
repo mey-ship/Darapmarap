@@ -1,3 +1,4 @@
+trade_goods = unknown
 
 
 
@@ -7,3 +8,6 @@ discovered_by = south_american
 1500.4.23 = { discovered_by = POR }
 1516.1.23 = { discovered_by = SPA }
 
+native_size = 5
+native_ferocity = 1
+native_hostileness = 2

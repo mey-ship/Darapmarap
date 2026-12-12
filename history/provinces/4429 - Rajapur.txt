@@ -2,7 +2,7 @@
 culture = marathi
 religion = hinduism
 capital = "Rajapur"
-trade_goods = spices
+trade_goods = unknown
 base_tax = 2
 base_production = 2
 base_manpower = 1

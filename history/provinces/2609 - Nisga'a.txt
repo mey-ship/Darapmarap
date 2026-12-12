@@ -1,9 +1,9 @@
+trade_goods = unknown
 # No previous file for Nisga'a
 
 culture = chinook 	#sub-branch of Tsimshian, suspected Penutian language
 religion = totemism
 capital = "Quileute"
-trade_goods = unknown
 hre = no
 base_tax = 1 
 base_production = 1

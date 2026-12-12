@@ -3,7 +3,7 @@
 culture = korean
 religion = confucianism
 capital = "Gyeongju"
-trade_goods = tea
+trade_goods = unknown
 hre = no
 base_tax = 5
 base_production = 5

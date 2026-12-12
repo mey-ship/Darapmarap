@@ -3,7 +3,7 @@
 culture = malayan
 religion = sunni
 capital = "Tanjungpinaung"
-trade_goods = naval_supplies
+trade_goods = unknown
 hre = no
 base_tax = 3 
 base_production = 3

@@ -3,7 +3,7 @@
 culture = uyghur
 religion = tengri_pagan_reformed
 capital = "Balikul"
-trade_goods = wine
+trade_goods = unknown
 hre = no
 base_tax = 3 
 base_production = 3

@@ -1,10 +1,10 @@
+trade_goods = unknown
 #1809 - Cheyenne
 
 
 culture = shoshone
 religion = totemism
 capital = "Cheyenne"
-trade_goods = unknown
 hre = no
 base_tax = 1 
 base_production = 1
@@ -17,5 +17,5 @@ native_hostileness = 8
 
 discovered_by = north_american
 
-1710.1.1 = { owner = --- controller = --- remove_core = COM is_city = no } #Comanche migrations
+1710.1.1 = {   remove_core = COM } #Comanche migrations
 1738.1.1 = { discovered_by = FRA }# Pierre Gaultier de Varennes, no real settlements until the very late 1800's

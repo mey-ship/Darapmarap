@@ -1,0 +1,77 @@
+# ==========================================
+# LAND: 1600+ (k = 4 -> 6, 200%+ -> 8)
+# ==========================================
+overforce_1600_t1 = {
+	potential = {
+		ai = no
+		is_year = 1600
+	}
+	trigger = {
+		army_size_percentage = 1.05
+		NOT = { army_size_percentage = 1.25 }
+	}
+	land_maintenance_modifier = 0.18
+}
+
+overforce_1600_t2 = {
+	potential = {
+		ai = no
+		is_year = 1600
+	}
+	trigger = {
+		army_size_percentage = 1.25
+		NOT = { army_size_percentage = 1.50 }
+	}
+	land_maintenance_modifier = 0.30
+}
+
+overforce_1600_t3 = {
+	potential = {
+		ai = no
+		is_year = 1600
+	}
+	trigger = {
+		army_size_percentage = 1.50
+		NOT = { army_size_percentage = 2.00 }
+	}
+	land_maintenance_modifier = 0.40
+}
+
+overforce_1600_t4 = {
+	potential = {
+		ai = no
+		is_year = 1600
+	}
+	trigger = {
+		army_size_percentage = 2.00
+	}
+	land_maintenance_modifier = 0.85
+}
+
+# ==========================================
+# NAVAL: 1600+ (k = 4 -> 6, 200%+ -> 8)
+# ==========================================
+naval_overforce_1600_t1 = {
+	potential = {
+		ai = no
+		is_year = 1600
+	}
+	trigger = {
+		navy_size_percentage = 1.05
+		NOT = { navy_size_percentage = 1.25 }
+	}
+	naval_maintenance_modifier = 0.18
+}
+
+naval_overforce_1600_t2 = {
+	potential = {
+		ai = no
+		is_year = 1600
+	}
+	trigger = {
+		navy_size_percentage = 1.25
+		NOT = { navy_size_percentage = 1.50 }
+	}
+	naval_maintenance_modifier = 0.30
+}
+

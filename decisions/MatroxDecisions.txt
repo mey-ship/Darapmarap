@@ -376,7 +376,8 @@ country_decisions = {
 country_decisions = {
 
 	spend_splendor_reform_progress = {
-		color = { 128 0 128 }
+		major = yes
+		color = { 160 60 220 }
 		potential = {
 			ai = no
 		}

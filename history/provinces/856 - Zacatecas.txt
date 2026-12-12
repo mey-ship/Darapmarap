@@ -1,3 +1,4 @@
+trade_goods = unknown
 #856 - Zacatecas
 
 culture = chichimecan 
@@ -6,9 +7,7 @@ religion = animism
 #owner = CCM
 #controller = CCM
 #add_core = CCM
-tribal_owner = CCM
 capital = "Zacatecas" 
-trade_goods = gold
 hre = no
 base_tax = 1
 base_production = 1
@@ -21,11 +20,10 @@ discovered_by = mesoamerican
 
 1546.1.1 = {
 	discovered_by = SPA
-	owner = SPA
-	controller = SPA
-	add_core = SPA
 	culture = castillian
 	religion = catholic
-	trade_goods = gold
 } # First discoveries of silver 
-1810.9.16 = { owner = MEX add_core = MEX controller = MEX } # Mexican War of Independence
+1810.9.16 = { } # Mexican War of Independence
+native_size = 5
+native_ferocity = 1
+native_hostileness = 2

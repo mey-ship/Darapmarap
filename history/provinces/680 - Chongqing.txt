@@ -3,7 +3,7 @@
 culture = sichuanese
 religion = confucianism
 capital = "Chongqing"
-trade_goods = spices
+trade_goods = unknown
 hre = no
 base_tax = 8 
 base_production = 8

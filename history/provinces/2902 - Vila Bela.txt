@@ -1,10 +1,10 @@
+trade_goods = unknown
 # - Vila Bela
 
 culture = guarani
 discovered_by = south_american
 religion = animism
 capital = "Vila Bela"
-trade_goods = unknown
 hre = no
 base_tax = 1 
 base_production = 1
@@ -15,11 +15,6 @@ native_hostileness = 1
 
 1752.3.19 = {
 	discovered_by = POR
-	add_core = POR
-	owner = POR
-	controller = POR
 	culture = portugese
 	religion = catholic
-	trade_goods = copper
-	is_city = yes
 }

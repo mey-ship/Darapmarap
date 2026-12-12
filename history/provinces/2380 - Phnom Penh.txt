@@ -3,7 +3,7 @@
 culture = khmer
 religion = buddhism
 capital = "Chaktomuk"
-trade_goods = iron
+trade_goods = unknown
 hre = no
 base_tax = 5
 base_production = 5

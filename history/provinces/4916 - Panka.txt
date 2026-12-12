@@ -1,10 +1,10 @@
+trade_goods = unknown
 # No previous file for Panka
 
 
 culture = pawnee
 religion = totemism
 capital = "Panka"
-trade_goods = unknown
 hre = no
 base_tax = 3
 base_production = 2

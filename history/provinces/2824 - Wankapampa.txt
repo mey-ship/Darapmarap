@@ -1,15 +1,14 @@
+trade_goods = unknown
 # - Wankapampa
 
 
 culture = inca
 religion = inti
 capital = "Wankapampa"
-trade_goods = wool
 hre = no
 base_tax = 3 
 base_production = 3
 base_manpower = 2
-is_city = yes
 
 
 
@@ -19,15 +18,9 @@ discovered_by = CHM
 
 
 1467.1.1 = {
-	owner = INC
-	controller = INC
-	add_core = INC
 }
 1524.1.1 = { discovered_by = SPA }
 1532.11.16 = {
-	owner = SPA
-	controller = SPA
-	add_core = SPA
 	culture = castillian
 	religion = catholic
 } # Battle of Cajamarca
@@ -35,3 +28,6 @@ discovered_by = CHM
 1538.1.1 = { unrest = 5 } # Almagro is defeated & executed
 1541.1.1 = { unrest = 6 } # Pizzaro is assassinated by supporters of Almagro, his brother assumes control
 1548.1.1 = { unrest = 0 } # Gonzalo Pizzaro is also executed & Spain regains control
+native_size = 5
+native_ferocity = 1
+native_hostileness = 2

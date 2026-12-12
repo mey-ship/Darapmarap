@@ -1,9 +1,9 @@
+trade_goods = unknown
 # - Tehuelmapu
 
 culture = patagonian
 religion = animism
 capital = "Tehuelmapu"
-trade_goods = unknown
 hre = no
 base_tax = 1 
 base_production = 1

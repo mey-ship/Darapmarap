@@ -1,9 +1,9 @@
+trade_goods = unknown
 # No previous file for Yuki
 
 culture = chinook
 religion = totemism
 capital = "Yuki"
-trade_goods = unknown
 hre = no
 base_tax = 1 
 base_production = 1

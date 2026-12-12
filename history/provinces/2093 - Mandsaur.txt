@@ -3,7 +3,7 @@
 culture = malvi
 religion = hinduism
 capital = "Mandsaur"
-trade_goods = spices	#Opium
+trade_goods = unknown	#Opium
 hre = no
 base_tax = 3 
 base_production = 3

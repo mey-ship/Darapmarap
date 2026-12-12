@@ -1,10 +1,10 @@
+trade_goods = unknown
 #873 - Chinook
 
 
 culture = chinook
 religion = totemism
 capital = "Chinook" 
-trade_goods = fur 
 hre = no 
 base_tax = 2 
 base_production = 2
@@ -21,16 +21,10 @@ extra_cost = 10
 1778.1.1 = { discovered_by = GBR }
 
 1811.1.1 = {
-	owner = USA
-	controller = USA
-	add_core = USA
 	religion = protestant
 	culture = american 
 } #Fort Astoria
 1814.12.24 = {
-	owner = GBR
-	controller = GBR
-	add_core = GBR
 	remove_core = USA
 	culture = english
 	religion = protestant

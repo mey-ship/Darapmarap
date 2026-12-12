@@ -18118,7 +18118,7 @@ UKR_ideas = {
 ARB_ideas = {
 	start = {
 		infantry_power = 0.1
-		global_manpower_modifier = 0.2
+		global_manpower_modifier = 0.15
 		}
 	bonus = {
 		defensiveness = 0.2

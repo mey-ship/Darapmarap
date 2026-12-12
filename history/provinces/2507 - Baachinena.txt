@@ -1,9 +1,9 @@
+trade_goods = unknown
 # No previous file for Baachinena
 
 culture = wichita
 religion = totemism
 capital = "Baachinena"
-trade_goods = unknown
 hre = no
 base_tax = 1 
 base_production = 1

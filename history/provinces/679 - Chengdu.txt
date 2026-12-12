@@ -3,7 +3,7 @@
 culture = sichuanese
 religion = confucianism
 capital = "Chengdu"
-trade_goods = silk
+trade_goods = unknown
 hre = no
 base_tax = 9
 base_production = 9

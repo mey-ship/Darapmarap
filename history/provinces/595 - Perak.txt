@@ -3,7 +3,7 @@
 culture = malayan
 religion = sunni
 capital = "Perak"
-trade_goods = copper
+trade_goods = unknown
 hre = no
 base_tax = 5
 base_production = 5

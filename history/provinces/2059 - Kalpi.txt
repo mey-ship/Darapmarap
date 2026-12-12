@@ -2,7 +2,7 @@
 culture = vindhyan
 religion = hinduism
 capital = "Kalpi"
-trade_goods = cloth#Carpets
+trade_goods = unknown#Carpets
 base_tax = 4
 base_production = 4
 base_manpower = 1

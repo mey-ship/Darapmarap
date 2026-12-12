@@ -1,10 +1,10 @@
+trade_goods = unknown
 # No previous file for Kesagami
 
 
 culture = cree
 religion = totemism
 capital = "Kesagami"
-trade_goods = fur
 hre = no
 base_tax = 1 
 base_production = 1

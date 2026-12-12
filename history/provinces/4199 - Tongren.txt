@@ -3,7 +3,7 @@
 culture = miao
 religion = animism
 capital = "Tongren"
-trade_goods = tea
+trade_goods = unknown
 hre = no
 base_tax = 1 
 base_production = 1

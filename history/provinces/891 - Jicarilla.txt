@@ -1,9 +1,9 @@
+trade_goods = unknown
 #891 - Jicarilla
 
 culture = pawnee #Old plains people
 religion = totemism
 capital = "Jicarilla"
-trade_goods = unknown
 hre = no
 base_tax = 1 
 base_production = 1

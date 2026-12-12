@@ -6,7 +6,7 @@ religion = dreamtime
 capital = "Woolna"
 hre = no
 
-trade_goods = tobacco #Nicotiana suaveolens plants were exchanged from the Top End to the Makassar
+trade_goods = unknown #Nicotiana suaveolens plants were exchanged from the Top End to the Makassar
 base_manpower = 1
 base_tax = 2 
 base_production = 2

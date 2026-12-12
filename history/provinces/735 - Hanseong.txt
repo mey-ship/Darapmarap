@@ -3,7 +3,7 @@
 culture = korean
 religion = confucianism
 capital = "Hanseong"
-trade_goods = paper
+trade_goods = unknown
 hre = no
 base_tax = 9
 base_production = 10

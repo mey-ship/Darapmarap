@@ -1,9 +1,9 @@
+trade_goods = unknown
 #2017 - Nehiyawewin
 
 culture = chipewyan
 religion = totemism 
 capital = "Nehiyawewin" 
-trade_goods = unknown 
 hre = no 
 base_tax = 1 
 base_production = 1
@@ -22,10 +22,5 @@ discovered_by = north_american
 } #French explorers and Henday
 
 1795.1.1 = {
-	owner = GBR
-	controller = GBR
-	add_core = GBR
-	is_city = yes
 	capital = "Fort Edmonton"
-	trade_goods = fur
 }

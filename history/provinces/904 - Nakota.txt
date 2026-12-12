@@ -1,10 +1,9 @@
+trade_goods = unknown
 #904 - Nakota
 
-tribal_owner = OEO
 culture = chiwere
 religion = totemism
 capital = "Nakota"
-trade_goods = unknown
 hre = no
 base_tax = 1 
 base_production = 1

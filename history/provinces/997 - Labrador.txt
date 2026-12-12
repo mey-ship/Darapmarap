@@ -1,9 +1,9 @@
+trade_goods = unknown
 #997 - Labrador
 
 culture = innu
 religion = totemism
 capital = "Labrador"
-trade_goods = unknown
 hre = no
 base_tax = 1 
 base_production = 1
@@ -19,4 +19,4 @@ discovered_by = north_american
 1498.1.1 = { discovered_by = POR } # João Fernandes Lavrador
 1576.7.28 = { discovered_by = ENG } # Martin Frobisher
 
-1750.1.1 = { trade_goods = fish }
+1750.1.1 = {  }

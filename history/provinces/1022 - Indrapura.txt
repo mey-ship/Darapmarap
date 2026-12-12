@@ -3,7 +3,7 @@
 culture = cham
 religion = hinduism
 capital = "Indrapura"
-trade_goods = incense
+trade_goods = unknown
 hre = no
 base_tax = 4 
 base_production = 4

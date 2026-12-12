@@ -3,7 +3,7 @@
 culture = sinhala
 religion = buddhism
 capital = "Gampala"
-trade_goods = gems
+trade_goods = unknown
 hre = no
 base_tax = 3
 base_production = 3

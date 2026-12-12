@@ -1,9 +1,9 @@
+trade_goods = unknown
 # No previous file for Maidu
 
 culture = yokuts
 religion = totemism
 capital = "Maidu"
-trade_goods = unknown
 hre = no
 base_tax = 1 
 base_production = 1

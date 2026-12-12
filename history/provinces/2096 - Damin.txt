@@ -3,7 +3,7 @@
 culture = jharkhandi
 religion = hinduism
 capital = "Deogarh"
-trade_goods = ivory
+trade_goods = unknown
 hre = no
 base_tax = 1 
 base_production = 1

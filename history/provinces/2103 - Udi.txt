@@ -4,7 +4,7 @@
 culture = evenk
 religion = tengri_pagan_reformed
 capital = "Udi"
-trade_goods = fur
+trade_goods = unknown
 hre = no
 base_tax = 1 
 base_production = 1

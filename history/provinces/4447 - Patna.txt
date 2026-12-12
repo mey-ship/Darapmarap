@@ -3,7 +3,7 @@
 culture = garjati
 religion = hinduism
 capital = "Patna"
-trade_goods = cotton
+trade_goods = unknown
 hre = no
 base_tax = 2
 base_production = 1

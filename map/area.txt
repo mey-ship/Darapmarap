@@ -2113,7 +2113,7 @@ west_bengal_area = { #4
 }
 
 gird_area = { #5 #Gird and Hadoti
-	525 528 740 4464 4465
+	525 528  4464 4465
 }
 
 baghelkhand_area = { #3

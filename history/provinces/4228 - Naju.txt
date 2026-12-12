@@ -3,7 +3,7 @@
 culture = korean
 religion = confucianism
 capital = "Naju"
-trade_goods = paper #And Silk
+trade_goods = unknown #And Silk
 hre = no
 base_tax = 3
 base_production = 3

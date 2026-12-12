@@ -3,7 +3,7 @@
 culture = central_thai
 religion = buddhism
 capital = "Nakhon Thung Yai"
-trade_goods = gems #Rubies etc
+trade_goods = unknown #Rubies etc
 hre = no
 base_tax = 4
 base_production = 4

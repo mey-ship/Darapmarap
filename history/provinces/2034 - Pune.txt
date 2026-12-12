@@ -3,7 +3,7 @@
 culture = marathi
 religion = hinduism
 capital = "Pune"
-trade_goods = grain	#Millet
+trade_goods = unknown	#Millet
 hre = no
 base_tax = 4
 base_production = 4

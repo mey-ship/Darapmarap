@@ -1,9 +1,9 @@
+trade_goods = unknown
 # No previous file for Calusa
 
 culture = yamasee
 religion = totemism
 capital = "Calusa"
-trade_goods = unknown
 hre = no
 base_tax = 1 
 base_production = 1

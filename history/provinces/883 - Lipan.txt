@@ -1,10 +1,10 @@
+trade_goods = unknown
 #883 - Lipan
 
 
 culture = lipan
 religion = totemism
 capital = "Lipan"
-trade_goods = grain
 hre = no
 base_tax = 1
 base_production = 1

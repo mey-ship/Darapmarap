@@ -1,10 +1,10 @@
+trade_goods = unknown
 # No previous file for Nicoya
 
 culture = muisca
 discovered_by = MCA
 religion = animism
 capital = "Nicoya"
-trade_goods = unknown
 hre = no
 base_tax = 1
 base_production = 1
@@ -23,12 +23,7 @@ discovered_by = south_american
 
 1544.1.1 = {
 	capital = "San Blas de Nicoya"
-	owner = SPA 
-	controller = SPA
-	add_core = SPA
 	culture = castillian
 	religion = catholic
-	trade_goods = naval_supplies
-	is_city = yes
 } # Founded 
-1810.9.16 = { owner = MEX add_core = MEX controller = SPA } # Mexican War of Independence
+1810.9.16 = { } # Mexican War of Independence

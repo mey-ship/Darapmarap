@@ -1,9 +1,9 @@
+trade_goods = unknown
 #1104 - Eiriksfjord
 
 culture = inuit
 religion = totemism
 capital = "Eiriksfjord"
-trade_goods = unknown
 hre = no
 base_tax = 1 
 base_production = 1
@@ -18,11 +18,6 @@ native_hostileness = 9
 1720.1.1 = { discovered_by = DAN }
 
 1721.1.1 = {
-	owner = DAN
-	controller = DAN
-	add_core = DAN
 	culture = danish
 	religion = protestant
-	trade_goods = fish
-	is_city = yes
 }

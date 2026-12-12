@@ -1,9 +1,9 @@
+trade_goods = unknown
 #2020 - Bannock
 
 culture = shoshone
 religion = totemism 
 capital = "Bannock"
-trade_goods = fur 
 hre = no 
 base_tax = 1 
 base_production = 1

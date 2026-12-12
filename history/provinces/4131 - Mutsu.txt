@@ -3,7 +3,7 @@
 culture = togoku
 religion = shinto
 capital = "Sannohe"
-trade_goods = livestock
+trade_goods = unknown
 hre = no
 base_tax = 3
 base_manpower = 2

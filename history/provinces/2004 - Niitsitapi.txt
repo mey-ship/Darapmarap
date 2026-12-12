@@ -1,3 +1,4 @@
+trade_goods = unknown
 #2004 - Niitsitapi
 
 latent_trade_goods = {
@@ -8,7 +9,6 @@ latent_trade_goods = {
 culture = blackfoot
 religion = totemism
 capital = "Niitsitapi"
-trade_goods = fur
 hre = no
 base_tax = 1 
 base_production = 1

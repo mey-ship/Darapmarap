@@ -3,7 +3,7 @@
 culture = khmer
 religion = buddhism
 capital = "Si Thep"
-trade_goods = grain
+trade_goods = unknown
 hre = no
 base_tax = 3 
 base_production = 3

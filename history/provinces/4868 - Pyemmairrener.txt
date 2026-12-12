@@ -6,7 +6,7 @@ religion = dreamtime
 capital = "Pyemmairrener"
 hre = no
 
-trade_goods = fur
+trade_goods = unknown
 base_manpower = 3
 base_tax = 1
 base_production = 2

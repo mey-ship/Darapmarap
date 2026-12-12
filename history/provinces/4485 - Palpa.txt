@@ -3,7 +3,7 @@
 culture = nepali
 religion = hinduism
 capital = "Palpa"
-trade_goods = naval_supplies
+trade_goods = unknown
 hre = no
 base_tax = 2
 base_production = 2

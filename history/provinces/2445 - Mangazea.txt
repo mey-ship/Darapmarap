@@ -3,7 +3,7 @@
 culture = samoyed
 religion = tengri_pagan_reformed #Sami Shamanism
 capital = "Mangazea"
-trade_goods = fur
+trade_goods = unknown
 hre = no
 base_tax = 3 
 base_production = 3

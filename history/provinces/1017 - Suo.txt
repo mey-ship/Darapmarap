@@ -3,7 +3,7 @@
 culture = japanese
 religion = shinto
 capital = "Yamaguchi"
-trade_goods = silk
+trade_goods = unknown
 base_tax = 4
 base_production = 2
 base_manpower = 3

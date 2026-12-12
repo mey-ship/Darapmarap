@@ -1,9 +1,9 @@
+trade_goods = unknown
 #495 - Antigua
 
 culture = carib
 religion = animism
 capital = "Antigua"
-trade_goods = unknown 
 hre = no
 base_tax = 4
 base_production = 5
@@ -20,20 +20,12 @@ discovered_by = ARW
 1516.1.23 = { discovered_by = SPA }
 
 1632.1.1 = {
-	owner = ENG
-	controller = ENG
-	add_core = ENG
 	capital = "St. John"
 	religion = protestant
 	culture = english 
-	is_city = yes
-	trade_goods = sugar 
 } # The first English settlers arrived
 1707.5.12 = {
 	discovered_by = GBR
-	owner = GBR
-	controller = GBR
-	add_core = GBR
 	remove_core = ENG
 }
 1736.1.1 = { unrest = 3 } # Slave uprising

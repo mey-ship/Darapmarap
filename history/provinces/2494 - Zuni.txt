@@ -1,10 +1,10 @@
+trade_goods = unknown
 # No previous file for Zuni
 
 
 culture = pueblo
 religion = totemism
 capital = "Zuni"
-trade_goods = wool
 hre = no
 base_tax = 1 
 base_production = 1

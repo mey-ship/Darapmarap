@@ -1,10 +1,10 @@
+trade_goods = unknown
 #879 - Apache
 
 
 culture = apache 
 religion = totemism
 capital = "Apache" 
-trade_goods = salt 
 hre = no 
 base_tax = 1 
 base_production = 1 

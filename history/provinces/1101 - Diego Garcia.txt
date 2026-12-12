@@ -16,7 +16,7 @@ native_hostileness = 0
 	culture = cosmopolitan_french
 	religion = catholic
 }
-1800.1.1 = { trade_goods = slaves }
+1800.1.1 = { trade_goods = unknown }
 1814.4.11 = {
 	remove_core = FRA
 } # Actually confirmed in the Treaty of Paris

@@ -1,9 +1,9 @@
+trade_goods = unknown
 #889 - Arapaho
 
 culture = wichita
 religion = totemism
 capital = "Arapaho"
-trade_goods = unknown
 hre = no
 base_tax = 1 
 base_production = 1

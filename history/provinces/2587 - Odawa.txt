@@ -1,9 +1,9 @@
+trade_goods = unknown
 # No previous file for Odawa
 
 culture = anishinabe
 religion = totemism
 capital = "Odawa"
-trade_goods = fur
 hre = no
 base_tax = 1 
 base_production = 1

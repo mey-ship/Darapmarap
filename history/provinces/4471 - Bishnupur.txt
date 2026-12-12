@@ -3,7 +3,7 @@
 culture = bengali
 religion = hinduism
 capital = "Bishnupur"
-trade_goods = naval_supplies
+trade_goods = unknown
 hre = no
 base_tax = 3
 base_production = 3

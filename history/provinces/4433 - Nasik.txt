@@ -3,7 +3,7 @@
 culture = marathi
 religion = hinduism
 capital = "Nasik"
-trade_goods = paper
+trade_goods = unknown
 hre = no
 base_tax = 2
 base_production = 2

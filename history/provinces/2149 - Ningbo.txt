@@ -3,7 +3,7 @@
 culture = wu
 religion = confucianism
 capital = "Ningbo"
-trade_goods = naval_supplies
+trade_goods = unknown
 hre = no
 base_tax = 6
 base_production = 7

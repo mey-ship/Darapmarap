@@ -3,7 +3,7 @@
 culture = korean
 religion = confucianism
 capital = "Suwon"
-trade_goods = chinaware
+trade_goods = unknown
 hre = no
 base_tax = 3
 base_production = 3

@@ -6,7 +6,7 @@ religion = dreamtime
 capital = "Wurundjeri"
 hre = no
 
-trade_goods = livestock
+trade_goods = unknown
 base_manpower = 2
 base_tax = 4
 base_production = 5

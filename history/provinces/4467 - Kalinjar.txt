@@ -2,7 +2,7 @@
 culture = vindhyan
 religion = hinduism
 capital = "Kalinjar"
-trade_goods = gems#Diamonds
+trade_goods = unknown#Diamonds
 base_tax = 2
 base_production = 2
 base_manpower = 1

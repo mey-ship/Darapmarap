@@ -3,7 +3,7 @@
 culture = oirats
 religion = vajrayana
 capital = "Anding"
-trade_goods = livestock
+trade_goods = unknown
 hre = no
 base_tax = 1 
 base_production = 1

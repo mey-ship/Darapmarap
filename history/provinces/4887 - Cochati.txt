@@ -1,10 +1,10 @@
+trade_goods = unknown
 # No previous file for Cochati
 
 
 culture = chickasaw
 religion = totemism
 capital = "Cochati"
-trade_goods = unknown
 hre = no
 base_tax = 3
 base_production = 2
@@ -15,14 +15,10 @@ native_hostileness = 6
 
 discovered_by = north_american
 
-1444.1.1 = { tribal_owner = CHI }
+1444.1.1 = { }
 1600.1.1 = {
-	tribal_owner = CHI
 } #Growth of Chickasaw power
 1786.1.10 = {
- owner = USA
-	controller = USA
-	add_core = USA
 	culture = american
 	religion = protestant 
 } #Treaty of Hopewell (with the Chickasaw), come under US authority

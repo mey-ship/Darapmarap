@@ -1,3 +1,4 @@
+trade_goods = unknown
 # - San Juan
 
 culture = huarpe
@@ -9,7 +10,6 @@ discovered_by = andean
 
 religion = animism
 capital = "San Juan"
-trade_goods = unknown
 hre = no
 base_tax = 1
 base_production = 2
@@ -20,17 +20,9 @@ native_hostileness = 9
 
 1561.3.2 = {
 	discovered_by = SPA
-	owner = SPA
-	controller = SPA
-	add_core = SPA
-	is_city = yes
-	trade_goods = wine
 	culture = castillian
 	religion = catholic
 } # Founded by Pedro del Castillo
 1816.7.9 = {
-	owner = LAP
-	controller = LAP
-	add_core = LAP
 	remove_core = SPA
 } # Argentina is declared independent

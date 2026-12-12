@@ -1,10 +1,10 @@
+trade_goods = unknown
 #882 - Mescalero
 
 
 culture = mescalero
 religion = totemism
 capital = "Mescalero" 
-trade_goods = wool
 hre = no 
 base_tax = 1
 base_production = 1 

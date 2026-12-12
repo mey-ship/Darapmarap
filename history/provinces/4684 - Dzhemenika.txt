@@ -3,7 +3,7 @@
 culture = oirats
 religion = sunni
 capital = "Dzhemenika"
-trade_goods = fish
+trade_goods = unknown
 hre = no
 base_tax = 1 
 base_production = 1

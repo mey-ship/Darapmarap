@@ -1,10 +1,10 @@
+trade_goods = unknown
 #862 - Yaqui
 
 
 culture = piman
 religion = totemism
 capital = "Yaqui" 
-trade_goods = unknown 
 hre = no 
 base_tax = 1 
 base_production = 1 
@@ -21,12 +21,7 @@ discovered_by = mesoamerican
 1533.1.1 = { discovered_by = SPA }
 
 1709.10.12 = {
-	owner = SPA
-	controller = SPA
-	add_core = SPA
-	is_city = yes
 	culture = castillian
 	religion = catholic
-	trade_goods = wool 
 }
-1810.9.16 = { owner = MEX add_core = MEX controller = SPA } # Mexican War of Independence
+1810.9.16 = { } # Mexican War of Independence

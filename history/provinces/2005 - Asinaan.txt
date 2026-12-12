@@ -1,9 +1,9 @@
+trade_goods = unknown
 #2005 - Asinaan
 
 culture = blackfoot
 religion = totemism
 capital = "Asinaan"
-trade_goods = unknown
 hre = no
 base_tax = 1 
 base_production = 1

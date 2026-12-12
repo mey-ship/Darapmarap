@@ -1,9 +1,9 @@
+trade_goods = unknown
 # No previous file for Nipigon
 
 culture = anishinabe
 religion = totemism 
 capital = "Nipigon" 
-trade_goods = fur
 hre = no 
 base_tax = 1
 base_production = 1 
@@ -19,23 +19,13 @@ discovered_by = north_american
 1611.1.1 = { discovered_by = ENG } # Henry Hudson
 
 1650.1.1 = { 
-	owner = ---
-	controller = ---
 	remove_core = OJI
-	is_city = no 
 } #Fleeing westward
 1684.1.1 = {
-	owner = FRA
-	controller = FRA
-	add_core = FRA
-	is_city = yes
 	capital = "Fort Népigon"
 } #French settlement. Ojibwe should have migrated west by then. 
 1707.5.12 = { discovered_by = GBR }
 1763.2.10 = {
-	owner = GBR
-	controller = GBR
-	add_core = GBR
 	remove_core = FRA
 	culture = english
 	religion = protestant

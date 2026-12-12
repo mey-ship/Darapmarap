@@ -2,7 +2,7 @@
 culture = gondi
 religion = hinduism
 capital = "Saugor"
-trade_goods = grain
+trade_goods = unknown
 base_tax = 1
 base_production = 1
 base_manpower = 2

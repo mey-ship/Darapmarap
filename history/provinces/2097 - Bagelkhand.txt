@@ -2,7 +2,7 @@
 culture = vindhyan
 religion = hinduism
 capital = "Batgahora"
-trade_goods = naval_supplies
+trade_goods = unknown
 base_tax = 2
 base_production = 2
 base_manpower = 1

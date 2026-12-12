@@ -3,7 +3,7 @@
 culture = cantonese
 religion = confucianism
 capital = "Ngchow"
-trade_goods = copper
+trade_goods = unknown
 hre = no
 base_tax = 1 
 base_production = 1

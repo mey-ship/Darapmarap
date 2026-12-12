@@ -1,9 +1,9 @@
+trade_goods = unknown
 #975 - Tsimshian
 
 culture = chinook
 religion = totemism
 capital = "Tsimshian"
-trade_goods = unknown
 hre = no
 base_tax = 1 
 base_production = 1

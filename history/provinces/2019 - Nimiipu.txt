@@ -1,9 +1,9 @@
+trade_goods = unknown
 # 2019 - Nimiipu
 
 culture = chinook
 religion = totemism 
 capital = "Nimiipu" 
-trade_goods = unknown 
 hre = no 
 base_tax = 1 
 base_production = 1

@@ -1,10 +1,10 @@
+trade_goods = unknown
 # - Sergipe
 
 culture = tupinamba
 discovered_by = south_american
 religion = animism
 capital = "Sergipe"
-trade_goods = unknown
 hre = no
 base_tax = 2 
 base_production = 4
@@ -15,25 +15,15 @@ native_hostileness = 3
 
 1500.4.23 = { discovered_by = POR } # Pedro Álvares Cabral
 1545.1.1 = {
-	owner = POR
-	controller = POR
-	add_core = POR
-	is_city = yes
-	trade_goods = tropical_wood
 	culture = portugese
 	religion = catholic
 }
 1590.1.1 = { capital = "São Cristóvão" }
 1624.5.1 = {
-	owner = NED
-	controller = NED
-	add_core = NED
 	religion = reformed
 	culture = dutch
 }
 1625.4.1 = {
-	owner = POR
-	controller = POR
 	remove_core = NED
 	culture = portugese
 	religion = catholic

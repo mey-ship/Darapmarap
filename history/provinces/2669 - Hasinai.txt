@@ -1,10 +1,10 @@
+trade_goods = unknown
 # No previous file for Hasinai
 
 
 culture = caddo
 religion = totemism
 capital = "Hasinai"
-trade_goods = unknown
 hre = no
 base_tax = 1 
 base_production = 1

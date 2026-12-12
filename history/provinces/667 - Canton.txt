@@ -3,7 +3,7 @@
 culture = cantonese
 religion = confucianism
 capital = "Canton"
-trade_goods = incense
+trade_goods = unknown
 hre = no
 base_tax = 12 
 base_production = 12

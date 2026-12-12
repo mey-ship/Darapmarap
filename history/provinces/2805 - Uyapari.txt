@@ -1,3 +1,4 @@
+trade_goods = unknown
 # - Uyapari
 
 
@@ -6,7 +7,6 @@ discovered_by = south_american
 religion = animism
 capital = "Uyapari"
 
-trade_goods = coffee
 hre = no
 base_tax = 1 
 base_production = 1
@@ -23,9 +23,6 @@ native_hostileness = 6
 1516.1.23 = { discovered_by = SPA }
 
 1531.8.1 = {
-	owner = SPA 
-	controller = SPA
-	add_core = SPA
 	unrest = 5
 	culture = castillian
 	religion = catholic
@@ -33,16 +30,10 @@ native_hostileness = 6
 1550.1.1 = { unrest = 3 }
 1652.1.1 = { unrest = 0 } # Last uprising is put down
 1811.7.5 = {
-	owner = VNZ
-	controller = VNZ
-	add_core = VNZ
 } # Venezuela declared its independence
-1812.7.25 = { controller = SPA } # The revolutionary army is defeated
-1813.8.7 = { controller = VNZ } # The Second Republic of Venezuela is established
-1814.1.1 = { controller = SPA } # The end of the second republic
+1812.7.25 = { } # The revolutionary army is defeated
+1813.8.7 = { } # The Second Republic of Venezuela is established
+1814.1.1 = { } # The end of the second republic
 1819.12.17 = {
-	owner = COL
-	controller = COL
-	add_core = COL
 	remove_core = SPA
 } # The establishment of Gran Colombia

@@ -1,10 +1,10 @@
+trade_goods = unknown
 # - Marajo
 
 culture = tupinamba
 discovered_by = south_american
 religion = animism
 capital = "Marajo"
-trade_goods = unknown
 hre = no
 base_tax = 1 
 base_production = 1
@@ -20,13 +20,8 @@ native_hostileness = 3
 1516.1.23 = { discovered_by = SPA }
 
 1616.1.12 = {
-	owner = POR
-	controller = POR
-	add_core = POR
-	is_city = yes
 	capital = "Vigia"
 	culture = portugese
 	religion = catholic
-	trade_goods = sugar
 }
 1738.11.19 = { capital = "Breves" }

@@ -3,7 +3,7 @@
 culture = malayan
 religion = sunni
 capital = "Pattani"
-trade_goods = tropical_wood
+trade_goods = unknown
 hre = no
 base_tax = 6
 base_production = 6

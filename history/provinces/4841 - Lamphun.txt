@@ -3,7 +3,7 @@
 culture = northern_thai
 religion = buddhism
 capital = "Lamphun"
-trade_goods = grain
+trade_goods = unknown
 hre = no
 base_tax = 4 
 base_production = 3

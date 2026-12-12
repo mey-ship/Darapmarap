@@ -1,9 +1,9 @@
+trade_goods = unknown
 #803 - Moxos
 
 culture = guarani
 religion = animism
 capital = "Moxos"
-trade_goods = unknown
 hre = no
 base_tax = 1 
 base_production = 1
@@ -20,14 +20,9 @@ discovered_by = andean
 1571.8.2 = { discovered_by = SPA }
 
 1686.1.1 = {
-	owner = SPA
-	controller = SPA
-	add_core = SPA
 	capital = "Trinidad"
-	is_city = yes
 	culture = castillian
 	religion = catholic
-	trade_goods = grain
 } # Founded by Padre Cipriano Barace
-1711.1.1 = { add_core = SPA }
-1809.7.16 = { revolt = { type = nationalist_rebels size = 0 } controller = REB } # Bolivian War of Independence
+1711.1.1 = { }
+1809.7.16 = { revolt = { type = nationalist_rebels size = 0 } } # Bolivian War of Independence

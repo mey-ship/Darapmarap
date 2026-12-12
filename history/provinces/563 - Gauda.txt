@@ -3,7 +3,7 @@
 culture = bengali
 religion = hinduism
 capital = "Pandua"
-trade_goods = paper #And Silk
+trade_goods = unknown #And Silk
 hre = no
 base_tax = 6
 base_production = 6

@@ -3,7 +3,7 @@
 culture = kyushuan
 religion = shinto
 capital = "Kagoshima"
-trade_goods = iron
+trade_goods = unknown
 hre = no
 base_tax = 3
 base_manpower = 3

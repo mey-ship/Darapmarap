@@ -1,10 +1,10 @@
+trade_goods = unknown
 #901 - Pawnee
 
 
 culture = pawnee
 religion = totemism
 capital = "Pawnee"
-trade_goods = grain
 hre = no
 base_tax = 2 
 base_production = 1

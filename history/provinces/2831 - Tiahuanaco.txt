@@ -1,10 +1,9 @@
+trade_goods = unknown
 # - Tiahuanoco
 
 culture = aimara
 religion = inti
 capital = "Tiahuanoco"
-is_city = yes
-trade_goods = grain
 hre = no
 base_tax = 3 
 base_production = 3
@@ -17,16 +16,13 @@ discovered_by = andean
 
 
 1476.1.1 = {
-	owner = INC
-	controller = INC
-	add_core = INC
 }
 1533.8.29 = {
 	discovered_by = SPA
-	owner = SPA
-	controller = SPA
-	add_core = SPA
 	culture = castillian
 	religion = catholic
 }# The death of Atahualpa
-1809.7.16 = { revolt = { type = nationalist_rebels size = 2 } controller = REB } # Bolivian War of Independence
+1809.7.16 = { revolt = { type = nationalist_rebels size = 2 } } # Bolivian War of Independence
+native_size = 5
+native_ferocity = 1
+native_hostileness = 2
