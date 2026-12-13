@@ -1019,6 +1019,8 @@ son_sok_slot_1 = {
 				name = son_modern_government
 				duration = -1
 			}
+			change_unit_type = western
+			change_technology_group = western
 		}
 		ai_weight = {
 			factor = 0	#Tech difference should remain

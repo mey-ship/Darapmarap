@@ -15036,7 +15036,7 @@ MER_ideas = {
 		prestige = 1
 	}
 	mer_kumbhalgarh = {
-		infantry_power = 0.1
+		leader_land_manuever = 1
 	}
 	mer_city_of_lakes = {
 		production_efficiency = 0.1
