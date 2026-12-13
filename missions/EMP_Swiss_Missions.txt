@@ -1,4 +1,3 @@
-
 FU_swiss_missions_1 = {
 	slot = 1
 	generic = no
@@ -30,32 +29,10 @@ FU_swiss_missions_1 = {
 				name = SWI_integration_of_graubunden
 				duration = 5475
 			}
-		
-			custom_tooltip = SWI_if_done_via_subjugation
-			TTL = {
-				custom_tooltip = SWI_make_canton
-			}
-			custom_tooltip = SWI_if_done_via_direct_ownership
-			tooltip = {
-				switzerland_area = { add_base_tax = 1 }
-			}
-			
-			hidden_effect = {
-				if = {
-					limit = {
-						TTL = { 
-							is_subject_of = ROOT 
-							NOT = { is_subject_of_type = vassal } 
-						}
-					}
-					create_subject = {
-						subject_type = vassal
-						subject = TTL 
-					}
-				}
-				else = {
-					switzerland_area = { add_base_tax = 1 }
-				}
+			add_dip_power = 50
+			switzerland_area = {
+				limit = { country_or_non_sovereign_subject_holds = ROOT }
+				add_base_tax = 1
 			}
 		}
 	}
@@ -136,7 +113,6 @@ FU_swiss_missions_1 = {
 			}
 			OR = {
 				NOT = { country_or_non_sovereign_subject_holds = ROOT }
-				NOT = { has_building = ramparts }
 				NOT = { has_fort_building_trigger = yes }
 			}
 		}
@@ -144,22 +120,18 @@ FU_swiss_missions_1 = {
 			205 = { 
 				country_or_non_sovereign_subject_holds = ROOT 
 				has_fort_building_trigger = yes
-				has_building = ramparts
 			}
 			166 = { 
 				country_or_non_sovereign_subject_holds = ROOT 
 				has_fort_building_trigger = yes
-				has_building = ramparts
 			}
 			4727 = { 
 				country_or_non_sovereign_subject_holds = ROOT 
 				has_fort_building_trigger = yes
-				has_building = ramparts
 			}
 			1873 = { 
 				country_or_non_sovereign_subject_holds = ROOT 
 				has_fort_building_trigger = yes
-				has_building = ramparts
 			}
 			
 			OR = {
@@ -234,7 +206,7 @@ FU_swiss_missions_1 = {
 	}
 	
 	swi_st_gallen_textiles = {
-		icon = fu_gallen_textiles
+		icon = mission_have_manufactories
 		required_missions = { swi_university_basel }
 		position = 10
 		provinces_to_highlight = { province_id = 1870 }
@@ -325,26 +297,24 @@ FU_swiss_missions_2 = {
 			4720 = { country_or_non_sovereign_subject_holds = ROOT }
 		}
 		effect = {
-		 create_subject = {
-		subject_type = vassal
-		subject = GNV 
-		}
-		create_subject = {
-		subject_type = march
-		subject = WUR 
-		}
-		create_subject = {
-		subject_type = vassal
-			subject = ROT 
-		}
-		create_subject = {
-		subject_type = march
-		 subject = TIR 
-						
-				}
+			create_subject = {
+				subject_type = vassal
+				subject = GNV 
+			}
+			create_subject = {
+				subject_type = march
+				subject = WUR 
+			}
+			create_subject = {
+				subject_type = vassal
+				subject = ROT 
+			}
+			create_subject = {
+				subject_type = march
+				subject = TIR 
 			}
 		}
-	
+	}
 	
 	swi_coalition_turin = {
 		icon = glory_to_turin
@@ -395,7 +365,6 @@ FU_swiss_missions_2 = {
 		required_missions = {	}
 		position = 8
 		trigger = {
-
 			army_size_percentage = 1 
 			OR = {
 				has_leader_with = { fire = 4 }
@@ -453,7 +422,7 @@ FU_swiss_missions_2 = {
 	}
 	
 	swi_caseus_helveticus = {
-		icon = fu_caseus_helveticus
+		icon = mission_early_game_buildings
 		required_missions = {
 			swi_hintersassen_citizenship
 		}
@@ -465,11 +434,10 @@ FU_swiss_missions_2 = {
 				province_id = 1873
 				province_id = 4722
 			}
-			NOT = {
-				OR = {
-					num_of_times_improved = 5 
-					has_production_building_trigger = yes
-				}
+			OR = {
+				NOT = { country_or_non_sovereign_subject_holds = ROOT }
+				NOT = { num_of_times_improved = 5 }
+				NOT = { has_production_building_trigger = yes }
 			}
 		}
 		trigger = {
@@ -588,7 +556,10 @@ FU_swiss_missions_3 = {
 			
 			custom_tooltip = " "
 			
-			add_power_projection = { amount = 25 }
+			add_power_projection = {
+				type = mission_rewards_power_projection
+				amount = 25
+			}
 			
 			custom_tooltip = " "
 			
@@ -743,7 +714,7 @@ FU_swiss_missions_4 = {
 		required_missions = { swi_imperial_immediacy }
 		position = 2 
 		trigger = {
-			vassal = 2 
+			canton = 3 
 			OR = {
 				has_parliament = yes 
 				full_idea_group = diplomatic_ideas 
@@ -1239,7 +1210,10 @@ FU_swiss_missions_5 = {
 			hidden_effect = {
 				every_subject_country = {
 					limit = {
-						is_subject_of_type = vassal
+						OR = {
+							is_subject_of_type = canton
+							is_subject_of_type = vassal
+						}
 					}
 					add_country_modifier = {
 						name = swi_signed_the_treaty_of_stans_subject_modifier
@@ -1299,7 +1273,7 @@ FU_swiss_missions_5 = {
 					name = swi_peaceful_debate_of_ideas_modifier
 					duration = 9125
 				}
-				custom_tooltip = swi_relations_with_heretics
+				add_dip_power = 100
 			}
 			hidden_effect = {
 				if = {
@@ -1356,24 +1330,7 @@ FU_swiss_missions_5 = {
 						name = swi_peaceful_debate_of_ideas_modifier
 						duration = 9125
 					}
-					custom_tooltip = swi_relations_with_heretics
-					hidden_effect = {
-						every_known_country = {
-							limit = {
-								OR = {
-									religion = hussite 
-									religion = protestant 
-									religion = reformed 
-									religion = anglican 
-									religion = orthodox
-								}
-							}
-							add_opinion = {
-								who = ROOT 
-								modifier = swi_peaceful_coexistence_of_beliefs_modifier
-							}
-						}
-					}
+					add_dip_power = 100
 				}
 			}
 		}

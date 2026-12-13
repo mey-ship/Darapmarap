@@ -140,7 +140,7 @@ mer_ujjain = {
 		position = 3
 		required_missions = { mer_avanti }
 		provinces_to_highlight = {
-			province_id = 518
+			province_id = 2058
 		}
 		trigger = {
 			is_at_war = no
