@@ -1753,12 +1753,7 @@ estate_qizilbash_convert_province_x = {
 #Establish Safavid Order
 estate_qizilbash_establish_safavid_order = {
 	can_select = {
-		has_dlc = "Golden Century"
-		any_owned_province = {
-			is_state_core = root
-			has_any_holy_order = no
-		}
-		can_create_holy_orders = yes
+		always = no
 	}
 	selection_weight = {
 		factor = 2.5

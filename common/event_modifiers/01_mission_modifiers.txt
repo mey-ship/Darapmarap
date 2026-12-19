@@ -11619,7 +11619,7 @@ egyptian_mil_westernization_3_modifier = {
 }
 
 egyptian_mil_westernization_4_modifier = {
-	army_tradition = 75
+	army_tradition = 0.75
 }
 
 mam_goods_from_the_east_modifier = {

@@ -123,9 +123,6 @@ gc_por_1 = {
 				limit = {
 					has_dlc = "Dharma"
 				}
-				763 = {
-					province_has_center_of_trade_of_level = 0
-				}
 			}
 			else = {
 				763 = {

@@ -1464,6 +1464,7 @@ iberian	= {
 	}
 	andalucian = {
 		primary = GRA
+		province = { local_has_samurai = yes }
 		province = { local_has_caravel = yes local_has_galleon = yes }
 		dynasty_names = {
 			Nasrid Ummayad Zirid
@@ -3909,6 +3910,7 @@ maghrebi = {
 	graphical_culture = muslimgfx
 	moroccan = {
 		primary = MOR
+		province = { local_has_samurai = yes }
 		dynasty_names = {
 			"Marinid" "Saadi" "al-Shabani" "Alaouite" Wattassid "al-Dila'i" "al-Tadsi" "al-Ilighi" 
 		}
@@ -3932,6 +3934,7 @@ maghrebi = {
 	}
 	tunisian = {
 		primary = TUN
+		province = { local_has_samurai = yes }
 		dynasty_names = {
 			"Hafsid" "Karamanli" "Muradid" "Husainid" "Banu Muhammad"
 		}
@@ -3953,6 +3956,7 @@ maghrebi = {
 	}
 	algerian = {
 		primary = ALG
+		province = { local_has_samurai = yes }
 		dynasty_names = {
 			"Beni Djellab" "Ouled Nail" "Ouled Sidi Cheikh" "Banu Rashid" "Banu Kinanah" Shammar "Ait Djennad"
 			"Ait Iraten" "Ait Idjer"
@@ -3975,6 +3979,7 @@ maghrebi = {
 	}
 	berber = {
 		primary = TLC
+		province = { local_has_samurai = yes }
 		dynasty_names = {
 			"al-Ilighi" "al-Tadsi" "Zayyanid" Maatka Wattasid Atfayyish "Beni Isguen" "al-Afdali" "Mzabi"
 			Tabghurin "al-Malshuti"

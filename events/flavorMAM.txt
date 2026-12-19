@@ -1089,20 +1089,26 @@ country_event = {
 	}
 
 	option = {
-		name = flavor_mam.103.b 
+		name = flavor_mam.103.b
 
 		capital_scope = {
 			set_province_flag = chose_egy_mission_flag
 		}
 		if = {
-			limit = { 
+			limit = {
 				EGY = { exists = no }
 			}
 			change_tag = EGY
-			swap_free_idea_group = yes
+			if = {
+				limit = {
+					has_custom_ideas = no
+					NOT = { has_idea_group = EGY_ideas }
+				}
+				country_event = { id = ideagroups.1 } #Swap Ideas
+			}
 		}
 		else = { add_prestige_or_monarch_power = { amount = 25 } }
-		
+
 		set_country_flag = egyptian_government_reform_flag
 		add_government_reform = egyptian_government_reform
 		set_country_flag = mam_enable_kashifs_local_organizations_flag
